@@ -1,0 +1,84 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import Media from '../../components/Media.astro';
+import { langPaths, href, tr, type Lang } from '../../lib/i18n';
+import { gallery, categories, ui, type Category } from '../../data/site';
+
+export const getStaticPaths = langPaths;
+const { lang } = Astro.props as { lang: Lang };
+const cats = [...new Set(gallery.map((g) => g.category))] as Category[];
+const count = (c: Category) => gallery.filter((g) => g.category === c).length;
+---
+<Layout lang={lang} title={tr(ui.nav.gallery, lang)} description={tr(ui.galleryLead, lang)} path="gallery">
+  <header class="page-head">
+    <a class="back" href={href(lang, '')}>{tr(ui.back, lang)}</a>
+    <p class="label" style="margin-top:28px">{tr(ui.nav.gallery, lang)} · {gallery.length}</p>
+    <h1>{lang === 'pt' ? 'Robôs' : lang === 'fr' ? 'Robots' : 'Robots'}</h1>
+    <p class="lead">{tr(ui.galleryLead, lang)}</p>
+  </header>
+
+  <div class="filters" role="group">
+    <button type="button" data-filter="all" aria-pressed="true">{tr(ui.all, lang)}<span class="n">{gallery.length}</span></button>
+    {cats.map((c) => <button type="button" data-filter={c} aria-pressed="false">{tr(categories[c], lang)}<span class="n">{count(c)}</span></button>)}
+  </div>
+
+  <div class="masonry" id="masonry">
+    {gallery.map((g) => (
+      <figure class="tile" data-cat={g.category} tabindex="0">
+        <Media media={g} lang={lang} ratio={g.image ? undefined : g.tall ? '3/4' : '4/3'} sizes="(max-width: 700px) 100vw, 400px" />
+        <figcaption>{tr(g.alt, lang)}</figcaption>
+      </figure>
+    ))}
+  </div>
+
+  <dialog class="lightbox" id="lightbox" aria-label={tr(ui.nav.gallery, lang)}>
+    <img class="lb-media" alt="" />
+    <p class="lb-cap"></p>
+    <button class="lb-btn lb-close" type="button" aria-label={tr(ui.close, lang)}>×</button>
+    <button class="lb-btn lb-prev" type="button" aria-label="←">‹</button>
+    <button class="lb-btn lb-next" type="button" aria-label="→">›</button>
+  </dialog>
+</Layout>
+
+<script>
+  const tiles = [...document.querySelectorAll<HTMLElement>('.tile')];
+  const buttons = document.querySelectorAll<HTMLButtonElement>('[data-filter]');
+  buttons.forEach((b) =>
+    b.addEventListener('click', () => {
+      buttons.forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+      const f = b.dataset.filter;
+      tiles.forEach((t) => (t.hidden = f !== 'all' && t.dataset.cat !== f));
+    })
+  );
+
+  // Ampliar fotos
+  const dlg = document.getElementById('lightbox') as HTMLDialogElement;
+  const img = dlg.querySelector('img')!;
+  const cap = dlg.querySelector('.lb-cap')!;
+  let idx = -1;
+  const fotos = () => tiles.filter((t) => !t.hidden && t.querySelector('img'));
+  const show = (i: number) => {
+    const list = fotos();
+    if (!list.length) return;
+    idx = (i + list.length) % list.length;
+    const el = list[idx].querySelector('img')!;
+    img.src = el.dataset.full || el.currentSrc || el.src;
+    img.alt = el.alt;
+    cap.textContent = list[idx].querySelector('figcaption')?.textContent ?? '';
+    if (!dlg.open) dlg.showModal();
+  };
+  tiles.forEach((t) => {
+    const open = () => { const i = fotos().indexOf(t); if (i >= 0) show(i); };
+    t.addEventListener('click', open);
+    t.addEventListener('keydown', (e) => e.key === 'Enter' && open());
+  });
+  dlg.querySelector('.lb-close')!.addEventListener('click', () => dlg.close());
+  dlg.querySelector('.lb-prev')!.addEventListener('click', () => show(idx - 1));
+  dlg.querySelector('.lb-next')!.addEventListener('click', () => show(idx + 1));
+  dlg.addEventListener('click', (e) => e.target === dlg && dlg.close());
+  document.addEventListener('keydown', (e) => {
+    if (!dlg.open) return;
+    if (e.key === 'ArrowLeft') show(idx - 1);
+    if (e.key === 'ArrowRight') show(idx + 1);
+  });
+</script>

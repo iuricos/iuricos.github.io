@@ -1,0 +1,167 @@
+---
+// Espiral áurea em zoom infinito, gerada matematicamente num <canvas>.
+// A espiral é auto-semelhante: girar 90° e ampliar por φ a leva nela mesma,
+// então o mergulho se repete para sempre sem emenda.
+interface Props { caption?: string; mini?: boolean; size?: number }
+const { caption, mini = false, size = 26 } = Astro.props;
+---
+{mini ? (
+  <span class="spiral mini" style={`width:${size}px;height:${size}px`}><canvas aria-hidden="true"></canvas></span>
+) : (
+<figure class="spiral">
+  <canvas aria-hidden="true"></canvas>
+  <figcaption class="mono">
+    <span>r = φ<sup>2θ/π</sup></span>
+    <span>φ = 1,6180339887…</span>
+  </figcaption>
+  {caption && <p class="spiral-cap">{caption}</p>}
+</figure>
+)}
+
+<script>
+  const PHI = (1 + Math.sqrt(5)) / 2;
+  type Sq = { x: number; y: number; s: number; cx: number; cy: number; a0: number };
+
+  // Decompõe um retângulo áureo em quadrados (corta à esquerda, topo, direita, baixo...).
+  function build() {
+    const LEVELS = 10; // níveis acima do quadro, para o zoom nunca "acabar"
+    let x = 0, y = 0, h = Math.pow(PHI, LEVELS), w = h * PHI;
+    const sq: Sq[] = [];
+    for (let i = 0; i < LEVELS + 40; i++) {
+      const side = i % 4;
+      if (side === 0) { const s = h; sq.push({ x, y, s, cx: x + s, cy: y + s, a0: Math.PI }); x += s; w -= s; }
+      else if (side === 1) { const s = w; sq.push({ x, y, s, cx: x, cy: y + s, a0: 1.5 * Math.PI }); y += s; h -= s; }
+      else if (side === 2) { const s = h; sq.push({ x: x + w - s, y, s, cx: x + w - s, cy: y, a0: 0 }); w -= s; }
+      else { const s = w; sq.push({ x, y: y + h - s, s, cx: x + s, cy: y + h - s, a0: 0.5 * Math.PI }); h -= s; }
+    }
+    const pole = { x: x + w / 2, y: y + h / 2 };
+    // índice do quadrado com lado ≈ 1 vira a referência de escala
+    return { sq, pole, ref: LEVELS };
+  }
+
+  function setup(fig: HTMLElement) {
+    const canvas = fig.querySelector('canvas')!;
+    const ctx = canvas.getContext('2d')!;
+    const { sq, pole, ref } = build();
+    const mini = fig.classList.contains('mini');
+    const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    // sentido do giro que leva o quadrado k+1 ao k (descoberto numericamente)
+    const c = (q: Sq) => ({ x: q.x + q.s / 2 - pole.x, y: q.y + q.s / 2 - pole.y });
+    const p0 = c(sq[ref]), p1 = c(sq[ref + 1]);
+    const rot = (p: { x: number; y: number }, a: number) => ({ x: p.x * Math.cos(a) - p.y * Math.sin(a), y: p.x * Math.sin(a) + p.y * Math.cos(a) });
+    const test = (sgn: number) => { const r = rot(p1, sgn * Math.PI / 2); return Math.hypot(r.x * PHI - p0.x, r.y * PHI - p0.y); };
+    const SIGN = test(1) < test(-1) ? 1 : -1;
+
+    let colors = { line: '', accent: '', faint: '' };
+    const readColors = () => {
+      const cs = getComputedStyle(document.documentElement);
+      colors = { line: cs.getPropertyValue('--line-2').trim(), accent: cs.getPropertyValue('--accent').trim(), faint: cs.getPropertyValue('--faint').trim() };
+    };
+    readColors();
+    new MutationObserver(readColors).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
+
+    let W = 0, H = 0, dpr = 1;
+    const resize = () => {
+      dpr = Math.min(window.devicePixelRatio || 1, 2);
+      const r = canvas.getBoundingClientRect();
+      W = r.width; H = r.height;
+      canvas.width = Math.round(W * dpr); canvas.height = Math.round(H * dpr);
+    };
+    resize();
+    new ResizeObserver(resize).observe(canvas);
+
+    // ponto no arco do quadrado k, fração u ∈ [0,1]
+    const arcPt = (k: number, u: number) => {
+      const q = sq[k]; const a = q.a0 + u * Math.PI / 2;
+      return { x: q.cx + q.s * Math.cos(a) - pole.x, y: q.cy + q.s * Math.sin(a) - pole.y };
+    };
+
+    const comets = (mini ? [0] : [0, 0.37, 0.71]).map((o) => ({ off: o }));
+    let t0 = performance.now(), visible = true, raf = 0;
+
+    const frame = (now: number) => {
+      const T = reduce ? 0 : (now - t0) / 1000;
+      const z = (T / 3.2) % 1;               // fase do zoom (1 quadrado a cada 3,2 s)
+      const base = Math.min(W, H) * (mini ? 0.40 : 0.30);   // tamanho em px do quadrado de referência
+      const scale = base * Math.pow(PHI, z);
+      const ang = SIGN * z * Math.PI / 2;
+      const cos = Math.cos(ang), sin = Math.sin(ang);
+      // o polo fica um pouco deslocado do centro, como num quadro áureo
+      const ox = W * 0.5, oy = H * 0.5;
+      const sRef = sq[ref].s;
+      const k = scale / sRef;
+      const tx = (p: { x: number; y: number }) => ({ x: ox + k * (p.x * cos - p.y * sin), y: oy + k * (p.x * sin + p.y * cos) });
+
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      ctx.clearRect(0, 0, W, H);
+      ctx.lineCap = 'round';
+
+      // quadrados de Fibonacci
+      for (let i = 0; i < sq.length; i++) {
+        const q = sq[i]; const px = q.s * k;
+        if (px < 1.2 || px > W * 6) continue;
+        const a = Math.min(1, (px - 1.2) / 30);
+        const c1 = tx({ x: q.x - pole.x, y: q.y - pole.y });
+        const c2 = tx({ x: q.x + q.s - pole.x, y: q.y - pole.y });
+        const c3 = tx({ x: q.x + q.s - pole.x, y: q.y + q.s - pole.y });
+        const c4 = tx({ x: q.x - pole.x, y: q.y + q.s - pole.y });
+        ctx.globalAlpha = a * 0.9;
+        ctx.strokeStyle = mini ? colors.faint : colors.line; ctx.lineWidth = mini ? 0.6 : 1;
+        ctx.beginPath(); ctx.moveTo(c1.x, c1.y); ctx.lineTo(c2.x, c2.y); ctx.lineTo(c3.x, c3.y); ctx.lineTo(c4.x, c4.y); ctx.closePath(); ctx.stroke();
+      }
+
+      // a espiral
+      ctx.globalAlpha = mini ? 1 : 0.55; ctx.strokeStyle = colors.accent; ctx.lineWidth = mini ? 1.6 : 1.2;
+      ctx.beginPath();
+      let first = true;
+      for (let i = 0; i < sq.length; i++) {
+        const px = sq[i].s * k; if (px > W * 6) continue; if (px < 0.3) break;
+        for (let j = 0; j <= 24; j++) {
+          const p = tx(arcPt(i, j / 24));
+          if (first) { ctx.moveTo(p.x, p.y); first = false; } else ctx.lineTo(p.x, p.y);
+        }
+      }
+      ctx.stroke();
+
+      // cometas: correm espiral adentro deixando rastro
+      const SPEED = 0.55, LEN = 1.6, STEPS = 40;
+      for (const cm of comets) {
+        const head = ((T * SPEED + cm.off * 6) % 6) + ref - 3 + z; // posição em "quadrados"
+        let prev: { x: number; y: number } | null = null;
+        for (let s = 0; s <= STEPS; s++) {
+          const pos = head - LEN * (1 - s / STEPS);
+          const i = Math.floor(pos); if (i < 0 || i >= sq.length) continue;
+          const p = tx(arcPt(i, pos - i));
+          if (prev) {
+            ctx.globalAlpha = Math.pow(s / STEPS, 2);
+            ctx.lineWidth = mini ? 0.5 + 1.2 * (s / STEPS) : 0.6 + 2.2 * (s / STEPS);
+            ctx.beginPath(); ctx.moveTo(prev.x, prev.y); ctx.lineTo(p.x, p.y); ctx.stroke();
+          }
+          prev = p;
+        }
+        if (prev) {
+          ctx.globalAlpha = 1; ctx.fillStyle = colors.accent;
+          ctx.shadowColor = colors.accent; ctx.shadowBlur = mini ? 0 : 12;
+          ctx.beginPath(); ctx.arc(prev.x, prev.y, mini ? 1.3 : 2.4, 0, Math.PI * 2); ctx.fill();
+          ctx.shadowBlur = 0;
+        }
+      }
+
+      // o polo
+      ctx.globalAlpha = 0.9; ctx.fillStyle = colors.accent;
+      ctx.beginPath(); ctx.arc(ox, oy, 1.6, 0, Math.PI * 2); ctx.fill();
+      ctx.globalAlpha = 1;
+
+      if (!reduce && visible) raf = requestAnimationFrame(frame);
+    };
+
+    new IntersectionObserver(([e]) => {
+      const was = visible; visible = e.isIntersecting;
+      if (visible && !was && !reduce) { cancelAnimationFrame(raf); raf = requestAnimationFrame(frame); }
+    }).observe(canvas);
+    raf = requestAnimationFrame(frame);
+  }
+
+  document.querySelectorAll<HTMLElement>('.spiral').forEach((el) => el.querySelector('canvas') && setup(el));
+</script>

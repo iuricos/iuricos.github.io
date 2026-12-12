@@ -1,0 +1,33 @@
+---
+// Uma linha da trajetória (pesquisa, equipes, experiência...), lida do banco.
+import { Image } from 'astro:assets';
+import type { ImageMetadata } from 'astro';
+import { campo, rich, type Item } from '../lib/banco';
+import { href, type Lang } from '../lib/i18n';
+import { projects } from '../data/site';
+interface Props { item: Item; lang: Lang }
+const { item: it, lang } = Astro.props;
+
+// Logo opcional: src/assets/media/logos/<id>.png (ou .jpg/.svg/.webp)
+const logos = import.meta.glob<{ default: ImageMetadata }>('/src/assets/media/logos/*.{png,jpg,jpeg,webp,svg}', { eager: true });
+const logo = Object.entries(logos).find(([k]) => k.split('/').pop()!.replace(/\.\w+$/, '') === it.id)?.[1].default;
+const SIGLAS: Record<string, string> = {
+  pibic_vlm: 'LARA', ic_biogas: 'CEMI', edra: 'EDRA', unbeatables: 'UNBT', ocean_samsung: 'OCN',
+  prisma: 'PRSM', monitoria_eletronica: 'ENE', audiovisual_freelance: 'FPV',
+  escoteiros_tesoureiro: 'ESC', unb: 'UnB', tecnico_informatica: 'CEMI',
+};
+const sigla = SIGLAS[it.id] ?? it.id.slice(0, 3).toUpperCase();
+const proj = projects.find((p) => p.id === it.id);
+const titulo = campo(it, 'titulo', lang);
+const local = campo(it, 'local', lang);
+const datas = campo(it, 'datas', lang);
+const texto = campo(it, 'curto', lang) || campo(it, 'texto', lang);
+---
+<article class="entry reveal">
+  <div class="badge">{logo ? <Image src={logo} alt="" width={52} height={52} style="border-radius:6px;object-fit:contain" /> : sigla}</div>
+  <div>
+    <h3>{proj ? <a href={href(lang, `projects/${proj.slug}`)}>{titulo}</a> : titulo}</h3>
+    <p class="org">{local && <>{local} · </>}<span class="when">{datas}</span></p>
+    {texto && <p class="desc" set:html={rich(texto)} />}
+  </div>
+</article>

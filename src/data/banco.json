@@ -1,0 +1,615 @@
+{
+  "perfil": {
+    "nome": "Iuri Costa Cavalcante",
+    "cidade_en": "Brasília, DF, Brazil",
+    "cidade_pt": "Brasília, DF, Brasil",
+    "cidade_fr": "Brasília, DF, Brésil",
+    "email": "iuri.ccavalcante@gmail.com",
+    "links": [
+      "linkedin.com/in/iuri-cavalcante-5774ab259",
+      "lattes.cnpq.br/4905113150346431"
+    ]
+  },
+  "secoes": {
+    "objetivo": {
+      "tipo": "paragrafo",
+      "titulo_en": "Objective",
+      "titulo_pt": "Objetivo",
+      "titulo_fr": "Objectif"
+    },
+    "formacao": {
+      "tipo": "formacao",
+      "titulo_en": "Education",
+      "titulo_pt": "Formação",
+      "titulo_fr": "Formation"
+    },
+    "experiencia": {
+      "tipo": "lista",
+      "titulo_en": "Professional Experience",
+      "titulo_pt": "Experiência Profissional",
+      "titulo_fr": "Expérience professionnelle"
+    },
+    "pesquisa": {
+      "tipo": "lista",
+      "titulo_en": "Research",
+      "titulo_pt": "Pesquisa",
+      "titulo_fr": "Recherche"
+    },
+    "atividades": {
+      "tipo": "lista",
+      "titulo_en": "Projects & Activities",
+      "titulo_pt": "Projetos e Atividades",
+      "titulo_fr": "Projets et Activités"
+    },
+    "habilidades": {
+      "tipo": "lista",
+      "titulo_en": "Technical Skills",
+      "titulo_pt": "Habilidades Técnicas",
+      "titulo_fr": "Compétences Techniques"
+    },
+    "idiomas": {
+      "tipo": "tabela",
+      "titulo_en": "Languages",
+      "titulo_pt": "Idiomas",
+      "titulo_fr": "Langues"
+    },
+    "premios": {
+      "tipo": "premios",
+      "titulo_en": "Achievements and Recognitions",
+      "titulo_pt": "Prêmios e Reconhecimentos",
+      "titulo_fr": "Prix et Distinctions"
+    },
+    "voluntariado": {
+      "tipo": "lista",
+      "titulo_en": "Volunteering",
+      "titulo_pt": "Voluntariado",
+      "titulo_fr": "Bénévolat"
+    },
+    "interesses": {
+      "tipo": "lista",
+      "titulo_en": "Interests",
+      "titulo_pt": "Interesses",
+      "titulo_fr": "Centres d'intérêt"
+    }
+  },
+  "itens": [
+    {
+      "id": "obj_robotica_ia",
+      "secao": "objetivo",
+      "tags": [
+        "sempre"
+      ],
+      "texto_en": "Mechatronics Engineering student with strong interest in robotics, automation, embedded systems, and applied AI. Seeking opportunities to contribute to research, innovation, and technological development in engineering projects.",
+      "texto_pt": "Estudante de Engenharia Mecatrônica com forte interesse em robótica, automação, sistemas embarcados e IA aplicada. Busco oportunidades para contribuir com pesquisa, inovação e desenvolvimento tecnológico em projetos de engenharia.",
+      "texto_fr": "Étudiant en génie mécatronique, fortement intéressé par la robotique, l'automatisation, les systèmes embarqués et l'IA appliquée. À la recherche d'opportunités pour contribuer à la recherche, à l'innovation et au développement technologique dans des projets d'ingénierie."
+    },
+    {
+      "id": "unb",
+      "secao": "formacao",
+      "tags": [
+        "sempre"
+      ],
+      "datas": "2024.1 – 2028.2",
+      "titulo_en": "B.Sc. in Mechatronics Engineering",
+      "titulo_pt": "Bacharelado em Engenharia Mecatrônica",
+      "local_en": "University of Brasília (UnB), Brasília, Brazil",
+      "local_pt": "Universidade de Brasília (UnB), Brasília, Brasil",
+      "texto_en": "Subareas of interest: aerial robotics, automation, embedded systems, autonomous vehicles, applied AI.",
+      "texto_pt": "Áreas de interesse: robótica aérea, automação, sistemas embarcados, veículos autônomos, IA aplicada.",
+      "titulo_fr": "Diplôme d'ingénieur en mécatronique (Bacharelado)",
+      "local_fr": "Université de Brasília (UnB), Brasília, Brésil",
+      "texto_fr": "Domaines d'intérêt : robotique aérienne, automatisation, systèmes embarqués, véhicules autonomes, IA appliquée."
+    },
+    {
+      "id": "tecnico_informatica",
+      "secao": "formacao",
+      "tags": [
+        "sempre"
+      ],
+      "datas": "2021 – 2023",
+      "titulo_en": "Technical High School Diploma in Computer Science",
+      "titulo_pt": "Técnico em Informática integrado ao Ensino Médio",
+      "local_en": "CEM Integrado do Gama, Brasília, Brazil",
+      "local_pt": "CEM Integrado do Gama, Brasília, Brasil",
+      "titulo_fr": "Baccalauréat technique en informatique",
+      "local_fr": "CEM Integrado do Gama, Brasília, Brésil"
+    },
+    {
+      "id": "monitoria_eletronica",
+      "secao": "experiencia",
+      "tags": [
+        "eletronica",
+        "embarcados",
+        "ensino",
+        "academico",
+        "monitoria"
+      ],
+      "datas": "2026.2",
+      "titulo_en": "Teaching Assistant (paid), Electronics Laboratory – Department of Electrical Engineering (ENE), UnB",
+      "titulo_pt": "Monitor Remunerado, Laboratório de Eletrônica – Departamento de Engenharia Elétrica (ENE), UnB",
+      "titulo_fr": "Moniteur (rémunéré), Laboratoire d'électronique – Département de génie électrique (ENE), UnB",
+      "texto_en": "Graded lab reports and supported students during electronics experiments. Supervised by Prof. Marcelo Lopes.",
+      "texto_pt": "Correção de relatórios e apoio aos alunos durante os experimentos de eletrônica. Supervisão do Prof. Marcelo Lopes.",
+      "texto_fr": "Correction de comptes rendus et accompagnement des étudiants pendant les travaux pratiques d'électronique. Sous la supervision du Prof. Marcelo Lopes.",
+      "curto_en": "Graded lab reports and answered students' questions during electronics experiments.",
+      "curto_pt": "Correção de relatórios e esclarecimento de dúvidas dos alunos nos experimentos de eletrônica.",
+      "curto_fr": "Correction de comptes rendus et réponses aux questions des étudiants pendant les TP d'électronique.",
+      "detalhes_pt": "No semestre 2026.2 fui monitor remunerado da disciplina de Laboratório de Eletrônica do Departamento de Engenharia Elétrica (ENE) da UnB, sob supervisão do Prof. Marcelo Lopes. Corrigia os relatórios dos alunos e tirava dúvidas durante os experimentos.",
+      "detalhes_en": "In the 2026.2 semester I was a paid teaching assistant for the Electronics Laboratory course at the Department of Electrical Engineering (ENE), University of Brasília, supervised by Prof. Marcelo Lopes. I graded students' lab reports and answered their questions during experiments.",
+      "detalhes_fr": "Au semestre 2026.2, j'ai été moniteur rémunéré du cours de Laboratoire d'électronique du Département de génie électrique (ENE) de l'Université de Brasília, sous la supervision du Prof. Marcelo Lopes. Je corrigeais les comptes rendus des étudiants et répondais à leurs questions pendant les expériences."
+    },
+    {
+      "id": "audiovisual_freelance",
+      "secao": "experiencia",
+      "tags": [
+        "audiovisual",
+        "drones",
+        "freelance",
+        "profissional"
+      ],
+      "datas": "2023 – 2025",
+      "titulo_en": "Drone Pilot and Videographer, Audiovisual Production Company",
+      "titulo_pt": "Piloto e Cinegrafista de Drone, Produtora Audiovisual",
+      "titulo_fr": "Pilote et vidéaste drone, société de production audiovisuelle",
+      "texto_en": "Paid projects for real clients: aerial filming of events and real estate with a self-built 5-inch FPV drone and a GoPro, plus basic video editing.",
+      "texto_pt": "Projetos pagos para clientes reais: filmagem aérea de eventos e imóveis com um drone FPV de 5 polegadas montado por mim e uma GoPro, além de edição básica.",
+      "texto_fr": "Projets rémunérés pour des clients réels : prises de vue aériennes d'événements et de biens immobiliers avec un drone FPV 5 pouces construit par moi et une GoPro, ainsi que du montage vidéo de base.",
+      "curto_en": "Aerial filming of events and real estate for paying clients with a self-built FPV drone; basic editing.",
+      "curto_pt": "Filmagem aérea de eventos e imóveis para clientes pagantes com drone FPV montado por mim; edição básica.",
+      "curto_fr": "Prises de vue aériennes d'événements et de biens immobiliers pour des clients, avec un drone FPV construit par moi ; montage de base.",
+      "simples_en": "Filming events and properties from the air with a drone I built myself.",
+      "simples_pt": "Filmar eventos e imóveis do alto com um drone que eu mesmo montei.",
+      "simples_fr": "Filmer des événements et des biens immobiliers depuis le ciel avec un drone que j'ai construit.",
+      "detalhes_pt": "De 2023 a 2025 trabalhei com uma produtora audiovisual, em projetos pagos para clientes reais. Fazia filmagens aéreas de eventos e de imóveis e a edição básica do material.\n\nO equipamento era meu: um drone FPV de 5 polegadas que eu mesmo montei e configurei, com uma GoPro para a captação. Foi a primeira vez que transformei o hobby de pilotar drones em trabalho, lidando com prazos, com o que o cliente esperava e com a necessidade de voar com segurança em lugares cheios de gente.",
+      "detalhes_en": "From 2023 to 2025 I worked with an audiovisual production company on paid projects for real clients. I filmed events and real estate from the air and did basic editing of the footage.\n\nThe equipment was my own: a 5-inch FPV drone that I built and tuned myself, carrying a GoPro for capture. It was the first time I turned my drone-flying hobby into work, dealing with deadlines, client expectations, and the need to fly safely in crowded places.",
+      "detalhes_fr": "De 2023 à 2025, j'ai travaillé avec une société de production audiovisuelle, sur des projets rémunérés pour des clients réels. Je réalisais des prises de vue aériennes d'événements et de biens immobiliers, ainsi que le montage de base des images.\n\nL'équipement était le mien : un drone FPV 5 pouces que j'ai construit et réglé moi-même, équipé d'une GoPro pour la captation. C'était la première fois que je transformais mon loisir de pilote de drone en travail, avec des délais, les attentes des clients et la nécessité de voler en sécurité dans des lieux fréquentés."
+    },
+    {
+      "id": "pibic_vlm",
+      "secao": "pesquisa",
+      "tags": [
+        "pesquisa",
+        "ia",
+        "robotica",
+        "visao",
+        "vlm",
+        "llm"
+      ],
+      "datas": "2026 – 2027",
+      "titulo_en": "PIBIC Undergraduate Research, LARA – UnB",
+      "titulo_pt": "Iniciação Científica (PIBIC), LARA – UnB",
+      "titulo_fr": "Recherche PIBIC (initiation scientifique), LARA – UnB",
+      "texto_en": "“Generation of Visual Cues for Reduction of False Positives in Robotic Missions”, advised by Prof. Hugo Tadashi Muniz Kussaba. Evaluating the failure-detection capability of the Gemini Robotics-ER 2 model and exploring visual cues, with scene descriptions generated by text LLMs, to make VLM-based mission validation more reliable.",
+      "texto_pt": "“Geração de Pistas Visuais para Redução de Falsos Positivos em Missões Robóticas”, orientado pelo Prof. Hugo Tadashi Muniz Kussaba. Avaliação da capacidade do modelo Gemini Robotics-ER 2 de detectar falhas e exploração de pistas visuais, com descrições de cena geradas por LLMs de texto, para tornar mais confiável a validação de missões por VLMs.",
+      "texto_fr": "« Génération d'indices visuels pour la réduction des faux positifs dans les missions robotiques », sous la direction du Prof. Hugo Tadashi Muniz Kussaba. Évaluation de la capacité du modèle Gemini Robotics-ER 2 à détecter des échecs et exploration d'indices visuels, avec des descriptions de scène générées par des LLMs textuels, pour fiabiliser la validation de missions par des VLMs.",
+      "curto_en": "Reducing false positives in robotic missions: evaluating Gemini Robotics-ER 2 for failure detection and using visual cues to make VLMs more reliable.",
+      "curto_pt": "Redução de falsos positivos em missões robóticas: avaliação do Gemini Robotics-ER 2 na detecção de falhas e uso de pistas visuais para tornar VLMs mais confiáveis.",
+      "curto_fr": "Réduction des faux positifs dans les missions robotiques : évaluation de Gemini Robotics-ER 2 pour la détection d'échecs et indices visuels pour fiabiliser les VLMs.",
+      "simples_en": "Making sure an AI doesn't say a robot succeeded when it actually failed.",
+      "simples_pt": "Garantir que uma IA não diga que um robô teve sucesso quando, na verdade, ele falhou.",
+      "simples_fr": "Faire en sorte qu'une IA ne dise pas qu'un robot a réussi alors qu'il a échoué.",
+      "detalhes_pt": "Vision-Language Models (VLMs) estão sendo usados para dizer se um robô cumpriu ou não a sua missão. O problema são os falsos positivos: o modelo afirma que a tarefa deu certo quando, na verdade, falhou. Enquanto isso acontecer, não dá para confiar plenamente nesses modelos.\n\nMinha pesquisa de iniciação científica busca formas complementares de detectar esses falsos positivos. Atualmente avaliamos a capacidade do modelo Gemini Robotics-ER 2 de identificar falhas em missões robóticas e exploramos as pistas visuais (visual cues) como meio de aumentar essa detecção, usando LLMs de texto para gerar descrições das cenas.\n\nO projeto é desenvolvido em Python no LARA (Laboratório de Automação e Robótica) da UnB, sob orientação do Prof. Hugo Tadashi Muniz Kussaba. Escolhi o tema pelo meu interesse em VLMs e em como eles podem tornar robôs mais autônomos e confiáveis.",
+      "detalhes_en": "Vision-Language Models (VLMs) are increasingly used to judge whether a robot has completed its mission. The problem is false positives: the model reports success when the task actually failed. As long as this happens, these models cannot be fully trusted.\n\nMy undergraduate research looks for complementary ways to detect these false positives. We are currently evaluating how well the Gemini Robotics-ER 2 model identifies failures in robotic missions and exploring visual cues as a way to improve failure detection, using text-only LLMs to generate scene descriptions.\n\nThe project is developed in Python at LARA (Automation and Robotics Laboratory), University of Brasília, advised by Prof. Hugo Tadashi Muniz Kussaba. I chose this topic because of my interest in VLMs and in how they can make robots more autonomous and reliable.",
+      "detalhes_fr": "Les Vision-Language Models (VLMs) sont de plus en plus utilisés pour juger si un robot a accompli sa mission. Le problème, ce sont les faux positifs : le modèle annonce un succès alors que la tâche a en réalité échoué. Tant que cela arrive, on ne peut pas faire entièrement confiance à ces modèles.\n\nMa recherche d'initiation scientifique explore des moyens complémentaires de détecter ces faux positifs. Nous évaluons actuellement la capacité du modèle Gemini Robotics-ER 2 à identifier des échecs dans des missions robotiques et explorons les indices visuels (visual cues) comme moyen d'améliorer cette détection, en utilisant des LLMs textuels pour générer des descriptions des scènes.\n\nLe projet est développé en Python au LARA (Laboratoire d'automatisation et de robotique) de l'Université de Brasília, sous la direction du Prof. Hugo Tadashi Muniz Kussaba. J'ai choisi ce sujet par intérêt pour les VLMs et pour la manière dont ils peuvent rendre les robots plus autonomes et plus fiables."
+    },
+    {
+      "id": "ic_biogas",
+      "secao": "pesquisa",
+      "tags": [
+        "pesquisa",
+        "automacao",
+        "energia",
+        "embarcados",
+        "sensores",
+        "dados"
+      ],
+      "datas": "2022 – 2023",
+      "titulo_en": "Junior Scientific Initiation (PIC Jr., CNPq scholarship), CEMI Gama Maker Space",
+      "titulo_pt": "Iniciação Científica Júnior (PIC Jr., bolsa CNPq), Espaço Maker do CEMI Gama",
+      "titulo_fr": "Initiation scientifique junior (PIC Jr., bourse CNPq), Espace Maker du CEMI Gama",
+      "texto_en": "Built and automated a biodigester with Arduino and ran an experiment with pH and temperature sensors: real-time data collection, production-efficiency analysis, and industrial design (C, Python). Advised by Prof. Marília Pinheiro; awarded at FeNaDANTE and FAPDF.",
+      "texto_pt": "Montagem e automação de um biodigestor com Arduino e ensaio com sensores de pH e temperatura: coleta de dados em tempo real, análise da eficiência da produção e design industrial (C, Python). Orientação da Prof.ª Marília Pinheiro; premiado na FeNaDANTE e na FAPDF.",
+      "texto_fr": "Construction et automatisation d'un biodigesteur avec Arduino et essai avec des capteurs de pH et de température : collecte de données en temps réel, analyse de l'efficacité de la production et design industriel (C, Python). Sous la direction de Prof. Marília Pinheiro ; primé à la FeNaDANTE et par la FAPDF.",
+      "curto_en": "Arduino-automated biodigester with pH and temperature sensing; awarded at FeNaDANTE and FAPDF.",
+      "curto_pt": "Biodigestor automatizado com Arduino e sensores de pH e temperatura; premiado na FeNaDANTE e na FAPDF.",
+      "curto_fr": "Biodigesteur automatisé avec Arduino et capteurs de pH et de température ; primé à la FeNaDANTE et par la FAPDF.",
+      "simples_en": "A homemade biogas generator that measures itself, built while I was still in high school.",
+      "simples_pt": "Um gerador de biogás caseiro que mede a si mesmo, construído quando eu ainda estava no ensino médio.",
+      "simples_fr": "Un générateur de biogaz fait maison qui se mesure lui-même, construit quand j'étais encore au lycée.",
+      "detalhes_pt": "Meu primeiro projeto de pesquisa, e o que me fez querer continuar pesquisando. Pelo PIC Jr., com bolsa do CNPq de setembro de 2022 a setembro de 2023, ainda no ensino médio, montei no Espaço Maker do CEMI Gama um biodigestor automatizado com Arduino e realizei um ensaio com sensores de pH e temperatura, com coleta de dados em tempo real, análise da eficiência da produção e design industrial. O trabalho, orientado pela Prof.ª Marília Pinheiro, gerou um relatório e foi premiado na FeNaDANTE e pela FAPDF. Foi onde aprendi o básico de ideação e de pesquisa.",
+      "detalhes_en": "My first research project, and the one that made me want to keep doing research. Through the PIC Jr. program, with a CNPq scholarship from September 2022 to September 2023, still in high school, I built an Arduino-automated biodigester at the CEMI Gama Maker Space and ran an experiment with pH and temperature sensors, with real-time data collection, production-efficiency analysis, and industrial design. Advised by Prof. Marília Pinheiro, the work produced a report and was awarded at FeNaDANTE and by FAPDF. It is where I learned the basics of ideation and research.",
+      "detalhes_fr": "Mon premier projet de recherche, et celui qui m'a donné envie de continuer. Dans le cadre du PIC Jr., avec une bourse du CNPq de septembre 2022 à septembre 2023, encore au lycée, j'ai construit à l'Espace Maker du CEMI Gama un biodigesteur automatisé avec Arduino et réalisé un essai avec des capteurs de pH et de température, avec collecte de données en temps réel, analyse de l'efficacité de la production et design industriel. Encadré par Prof. Marília Pinheiro, ce travail a donné lieu à un rapport et a été primé à la FeNaDANTE et par la FAPDF. C'est là que j'ai appris les bases de l'idéation et de la recherche."
+    },
+    {
+      "id": "edra",
+      "secao": "atividades",
+      "tags": [
+        "robotica",
+        "drones",
+        "embarcados",
+        "automacao",
+        "competicao",
+        "controle",
+        "eletronica"
+      ],
+      "datas": "2023 – 2024, 2026",
+      "titulo_en": "Aerial Robotics Team (EDRA), UnB",
+      "titulo_pt": "Equipe de Robótica Aérea (EDRA), UnB",
+      "texto_en": "Electronics division (2023–2024): maintenance and repair of the team's drones, including soldering and electronic assembly. Control division (2026): developing control loops and algorithms for autonomous drone missions with ROS 2 and PX4. Competed in the Brazilian Robotics Competition (CBR) 2024.",
+      "texto_pt": "Área de eletrônica (2023–2024): manutenção e reparo dos drones da equipe, incluindo soldagem e montagem eletrônica. Área de controle (2026): desenvolvimento de malhas de controle e algoritmos para missões autônomas de drones com ROS 2 e PX4. Participação na Competição Brasileira de Robótica (CBR) 2024.",
+      "curto_en": "Electronics (2023–2024: drone maintenance, soldering) and control (2026: autonomous mission algorithms with ROS 2, PX4). CBR 2024.",
+      "curto_pt": "Eletrônica (2023–2024: manutenção de drones, soldagem) e controle (2026: algoritmos de missões autônomas com ROS 2, PX4). CBR 2024.",
+      "titulo_fr": "Équipe de robotique aérienne (EDRA), UnB",
+      "texto_fr": "Pôle électronique (2023–2024) : maintenance et réparation des drones de l'équipe, y compris soudure et assemblage électronique. Pôle contrôle (2026) : développement de boucles de commande et d'algorithmes pour des missions autonomes de drones avec ROS 2 et PX4. Participation à la Compétition brésilienne de robotique (CBR) 2024.",
+      "curto_fr": "Électronique (2023–2024 : maintenance de drones, soudure) et contrôle (2026 : algorithmes de missions autonomes avec ROS 2, PX4). CBR 2024.",
+      "simples_en": "A university team that builds drones capable of flying missions without a pilot.",
+      "simples_pt": "Uma equipe da universidade que constrói drones capazes de cumprir missões sem piloto.",
+      "simples_fr": "Une équipe universitaire qui construit des drones capables d'accomplir des missions sans pilote.",
+      "detalhes_pt": "Drones sempre foram uma paixão, e a EDRA é onde mais aprendo sobre eles na prática.\n\nEntrei na equipe em 2023 na área de eletrônica. Até 2024 fui responsável por manter os drones da equipe voando: diagnosticar falhas, consertar, soldar e refazer a montagem eletrônica. Em 2024 participei da Competição Brasileira de Robótica (CBR) com a equipe.\n\nEm 2025 pausei minha participação e voltei em 2026, agora na área de controle, onde desenvolvo malhas de controle e algoritmos para missões autônomas usando ROS 2 e PX4, com testes em simulação (Gazebo) e em voo real.",
+      "detalhes_en": "Drones have always been a passion of mine, and EDRA is where I learn the most about them in practice.\n\nI joined the team in 2023 in the electronics division. Through 2024 I was responsible for keeping the team's drones flying: diagnosing failures, repairing them, soldering, and redoing electronic assemblies. In 2024 I competed with the team at the Brazilian Robotics Competition (CBR).\n\nI paused my participation in 2025 and came back in 2026 to the control division, where I develop control loops and algorithms for autonomous missions using ROS 2 and PX4, tested both in simulation (Gazebo) and in real flight.",
+      "detalhes_fr": "Les drones ont toujours été une passion, et l'EDRA est l'endroit où j'en apprends le plus sur eux en pratique.\n\nJ'ai rejoint l'équipe en 2023 au pôle électronique. Jusqu'en 2024, j'étais chargé de maintenir les drones de l'équipe en état de vol : diagnostiquer les pannes, les réparer, souder et refaire les assemblages électroniques. En 2024, j'ai participé avec l'équipe à la Compétition brésilienne de robotique (CBR).\n\nJ'ai mis ma participation en pause en 2025 et je suis revenu en 2026 au pôle contrôle, où je développe des boucles de commande et des algorithmes pour des missions autonomes avec ROS 2 et PX4, testés en simulation (Gazebo) et en vol réel."
+    },
+    {
+      "id": "edra_busca_pouso",
+      "secao": "atividades",
+      "tags": [
+        "robotica",
+        "drones",
+        "visao",
+        "controle",
+        "embarcados",
+        "ros"
+      ],
+      "datas": "2026",
+      "titulo_en": "Vision-Based Object Search and Precision Landing (EDRA)",
+      "titulo_pt": "Busca de Objetos e Pouso de Precisão com Visão (EDRA)",
+      "texto_en": "Developed the object detection (OpenCV), search, and landing control of an autonomous drone mission that finds a target and lands on top of it. Built with ROS 2 and PX4, validated in Gazebo and in real flight, running on a Raspberry Pi companion computer.",
+      "texto_pt": "Desenvolvi a detecção do objeto (OpenCV), a busca e o controle de pouso de uma missão autônoma em que o drone encontra um alvo e pousa sobre ele. Feito com ROS 2 e PX4, validado no Gazebo e em voo real, com uma Raspberry Pi como computador de bordo.",
+      "curto_en": "Autonomous drone mission (search, OpenCV detection, landing on target) validated in real flight; ROS 2, PX4, Raspberry Pi.",
+      "curto_pt": "Missão autônoma de drone (busca, detecção com OpenCV, pouso sobre o alvo) validada em voo real; ROS 2, PX4, Raspberry Pi.",
+      "titulo_fr": "Recherche d'objets et atterrissage de précision par vision (EDRA)",
+      "texto_fr": "Développement de la détection d'objet (OpenCV), de la recherche et du contrôle d'atterrissage d'une mission autonome dans laquelle le drone trouve une cible et se pose dessus. Réalisé avec ROS 2 et PX4, validé sur Gazebo et en vol réel, avec une Raspberry Pi comme ordinateur de bord.",
+      "curto_fr": "Mission autonome de drone (recherche, détection OpenCV, atterrissage sur la cible) validée en vol réel ; ROS 2, PX4, Raspberry Pi.",
+      "simples_en": "A drone that finds an object on its own and lands right on top of it.",
+      "simples_pt": "Um drone que encontra um objeto sozinho e pousa bem em cima dele.",
+      "simples_fr": "Un drone qui trouve un objet tout seul et se pose juste dessus.",
+      "detalhes_pt": "Uma missão autônoma em que o drone procura um objeto-alvo, o reconhece por visão computacional e pousa exatamente sobre ele.\n\nMinha parte foi praticamente todo o projeto: a detecção do objeto com OpenCV, a estratégia de busca e o controle de pouso de precisão. A máquina de estados que encadeia as etapas da missão foi feita por outro membro da equipe.\n\nO sistema roda em ROS 2 com PX4, em uma Raspberry Pi como computador de bordo. Foi desenvolvido e testado primeiro no Gazebo, em um ambiente Docker de simulação da equipe, e depois validado em voo real.",
+      "detalhes_en": "An autonomous mission in which the drone searches for a target object, recognizes it with computer vision, and lands precisely on top of it.\n\nI built most of the project: object detection with OpenCV, the search strategy, and the precision-landing control. The state machine that chains the mission stages was written by another team member.\n\nThe system runs on ROS 2 with PX4, on a Raspberry Pi companion computer. It was developed and tested first in Gazebo, inside the team's Docker simulation environment, and then validated in real flight.",
+      "detalhes_fr": "Une mission autonome dans laquelle le drone cherche un objet cible, le reconnaît par vision par ordinateur et se pose précisément dessus.\n\nJ'ai réalisé la plus grande partie du projet : la détection de l'objet avec OpenCV, la stratégie de recherche et le contrôle de l'atterrissage de précision. La machine à états qui enchaîne les étapes de la mission a été écrite par un autre membre de l'équipe.\n\nLe système fonctionne sous ROS 2 avec PX4, sur une Raspberry Pi utilisée comme ordinateur de bord. Il a d'abord été développé et testé sur Gazebo, dans l'environnement de simulation Docker de l'équipe, puis validé en vol réel."
+    },
+    {
+      "id": "unbeatables",
+      "secao": "atividades",
+      "tags": [
+        "robotica",
+        "humanoides",
+        "controle",
+        "simulacao",
+        "lideranca",
+        "gestao",
+        "competicao"
+      ],
+      "datas_en": "Aug 2026 – present",
+      "datas_pt": "ago. 2026 – atual",
+      "datas_fr": "août 2026 – présent",
+      "titulo_en": "Vice President, UnBeatables Robot Soccer Team, UnB",
+      "titulo_pt": "Vice-presidente, Equipe UnBeatables de Futebol de Robôs, UnB",
+      "titulo_fr": "Vice-président, équipe de football robotique UnBeatables, UnB",
+      "texto_en": "Vice president of the 6-member team since its restructuring: people management, task organization, and representing the team. On the technical side, I develop motion controllers for the NAO and K1 humanoid robots (walking, running, kicking) and simulate them in MuJoCo.",
+      "texto_pt": "Vice-presidente da equipe de 6 pessoas desde a sua reestruturação: gestão de pessoas, organização de tarefas e representação da equipe. Na parte técnica, desenvolvo controladores de movimento para os robôs humanoides NAO e K1 (caminhada, corrida, chute) e os simulo no MuJoCo.",
+      "texto_fr": "Vice-président de l'équipe de 6 personnes depuis sa restructuration : gestion des personnes, organisation des tâches et représentation de l'équipe. Sur le plan technique, je développe des contrôleurs de mouvement pour les robots humanoïdes NAO et K1 (marche, course, frappe) et les simule dans MuJoCo.",
+      "curto_en": "6-member team: people and task management; motion controllers for NAO and K1 humanoids (walking, kicking) simulated in MuJoCo.",
+      "curto_pt": "Equipe de 6 pessoas: gestão de pessoas e tarefas; controladores de movimento dos humanoides NAO e K1 (caminhada, chute) simulados no MuJoCo.",
+      "curto_fr": "Équipe de 6 personnes : gestion des personnes et des tâches ; contrôleurs de mouvement des humanoïdes NAO et K1 (marche, frappe) simulés dans MuJoCo.",
+      "simples_en": "Teaching humanoid robots to walk, run and kick a ball — and helping run the team that does it.",
+      "simples_pt": "Ensinar robôs humanoides a andar, correr e chutar uma bola — e ajudar a liderar a equipe que faz isso.",
+      "simples_fr": "Apprendre à des robots humanoïdes à marcher, courir et frapper un ballon — et aider à diriger l'équipe qui le fait.",
+      "detalhes_pt": "A UnBeatables é a equipe de futebol de robôs da Universidade de Brasília. Em agosto de 2026 a equipe foi reestruturada, e desde então sou vice-presidente de um time de 6 pessoas.\n\nNa gestão, cuido das pessoas, da organização das tarefas e da representação da equipe. Na parte técnica, desenvolvo os controladores dos robôs humanoides NAO e K1, ou seja, tudo o que envolve a sua movimentação: caminhada, corrida e chute. Os controladores são desenvolvidos e testados em simulação no MuJoCo.\n\nComo a equipe acabou de ser reestruturada, ainda não disputamos competições; estamos construindo a base técnica e o time para isso.",
+      "detalhes_en": "UnBeatables is the University of Brasília's robot soccer team. The team was restructured in August 2026, and since then I have been vice president of a 6-member team.\n\nOn the management side, I handle people, task organization, and representing the team. On the technical side, I develop the controllers of the NAO and K1 humanoid robots, that is, everything related to their movement: walking, running, and kicking. The controllers are developed and tested in simulation with MuJoCo.\n\nSince the team was just restructured, we have not competed yet; we are building the technical foundation and the team to do so.",
+      "detalhes_fr": "UnBeatables est l'équipe de football robotique de l'Université de Brasília. L'équipe a été restructurée en août 2026, et depuis je suis vice-président d'une équipe de 6 personnes.\n\nCôté gestion, je m'occupe des personnes, de l'organisation des tâches et de la représentation de l'équipe. Côté technique, je développe les contrôleurs des robots humanoïdes NAO et K1, c'est-à-dire tout ce qui concerne leurs mouvements : marche, course et frappe. Les contrôleurs sont développés et testés en simulation dans MuJoCo.\n\nL'équipe venant d'être restructurée, nous n'avons pas encore participé à des compétitions ; nous construisons la base technique et l'équipe pour y arriver."
+    },
+    {
+      "id": "ocean_samsung",
+      "secao": "atividades",
+      "tags": [
+        "empreendedorismo",
+        "design_thinking",
+        "produto",
+        "prototipagem"
+      ],
+      "datas_en": "Nov 2026 – Apr 2027",
+      "datas_pt": "nov. 2026 – abr. 2027",
+      "datas_fr": "nov. 2026 – avr. 2027",
+      "titulo_en": "Technology Residency, Samsung OCEAN – UnB/HUB",
+      "titulo_pt": "Residência Tecnológica Samsung OCEAN – UnB/HUB",
+      "titulo_fr": "Résidence technologique Samsung OCEAN – UnB/HUB",
+      "texto_en": "Design thinking and product ideation workshops. Developing, as a team, a device to support bed management in public hospitals.",
+      "texto_pt": "Oficinas de design thinking e ideação de produtos. Desenvolvimento, em equipe, de um dispositivo para auxiliar a gestão de leitos em hospitais públicos.",
+      "texto_fr": "Ateliers de design thinking et d'idéation de produits. Développement en équipe d'un dispositif d'aide à la gestion des lits dans les hôpitaux publics.",
+      "curto_en": "Developing a device to support bed management in public hospitals; design thinking and product ideation.",
+      "curto_pt": "Desenvolvimento de um dispositivo para a gestão de leitos em hospitais públicos; design thinking e ideação de produtos.",
+      "curto_fr": "Développement d'un dispositif pour la gestion des lits dans les hôpitaux publics ; design thinking et idéation de produits.",
+      "simples_en": "A device to help public hospitals know which beds are free.",
+      "simples_pt": "Um dispositivo para ajudar hospitais públicos a saber quais leitos estão livres.",
+      "simples_fr": "Un dispositif pour aider les hôpitaux publics à savoir quels lits sont libres.",
+      "detalhes_pt": "A Residência Tecnológica Samsung OCEAN, realizada na UnB/HUB de novembro de 2026 a abril de 2027, une capacitação e desenvolvimento de produto. Participamos de oficinas de design thinking e de ideação de produtos e aplicamos esses métodos em um projeto real.\n\nNossa equipe está desenvolvendo um dispositivo para auxiliar a gestão de leitos em hospitais públicos, um problema que afeta diretamente o tempo de atendimento dos pacientes. O projeto está em andamento.",
+      "detalhes_en": "The Samsung OCEAN Technology Residency, held at UnB/HUB from November 2026 to April 2027, combines training and product development. We take part in design thinking and product ideation workshops and apply these methods to a real project.\n\nOur team is developing a device to support bed management in public hospitals, a problem that directly affects how quickly patients are cared for. The project is in progress.",
+      "detalhes_fr": "La Résidence technologique Samsung OCEAN, à l'UnB/HUB de novembre 2026 à avril 2027, associe formation et développement de produit. Nous participons à des ateliers de design thinking et d'idéation de produits, et appliquons ces méthodes à un projet réel.\n\nNotre équipe développe un dispositif d'aide à la gestion des lits dans les hôpitaux publics, un problème qui influe directement sur la rapidité de prise en charge des patients. Le projet est en cours."
+    },
+    {
+      "id": "prisma",
+      "secao": "atividades",
+      "tags": [
+        "empreendedorismo",
+        "ia",
+        "llm",
+        "agentes",
+        "inovacao",
+        "web",
+        "cloud"
+      ],
+      "datas": "2025 – 2026",
+      "titulo_en": "PRISMA Startup Program, UnB",
+      "titulo_pt": "Programa PRISMA de Startups, UnB",
+      "titulo_fr": "Programme de startups PRISMA, UnB",
+      "texto_en": "Lean Startup and design thinking training. Built, for a real client, a proof of concept of AI agents that handle real estate customers on WhatsApp, answering property questions with RAG and MCP (n8n, Supabase, Docker, AWS). Met with companies in the Federal District and presented the project at the Curicaca festival.",
+      "texto_pt": "Capacitação em Lean Startup e design thinking. Desenvolvi, para um cliente real, uma prova de conceito de agentes de IA que atendem clientes de imobiliária no WhatsApp, respondendo dúvidas sobre imóveis com RAG e MCP (n8n, Supabase, Docker, AWS). Reuniões com empresas do DF e apresentação no festival Curicaca.",
+      "texto_fr": "Formation au Lean Startup et au design thinking. Développement, pour un client réel, d'une preuve de concept d'agents d'IA qui accueillent les clients d'une agence immobilière sur WhatsApp et répondent aux questions sur les biens avec RAG et MCP (n8n, Supabase, Docker, AWS). Rencontres avec des entreprises du District fédéral et présentation au festival Curicaca.",
+      "curto_en": "Proof of concept for a real client: AI agents answering real estate customers on WhatsApp with RAG and MCP (n8n, Supabase, AWS).",
+      "curto_pt": "Prova de conceito para cliente real: agentes de IA atendendo clientes de imobiliária no WhatsApp com RAG e MCP (n8n, Supabase, AWS).",
+      "curto_fr": "Preuve de concept pour un client réel : agents d'IA répondant aux clients d'une agence immobilière sur WhatsApp avec RAG et MCP (n8n, Supabase, AWS).",
+      "simples_en": "A WhatsApp assistant powered by AI that answers real estate customers' questions.",
+      "simples_pt": "Um assistente com IA no WhatsApp que responde às dúvidas de clientes de uma imobiliária.",
+      "simples_fr": "Un assistant IA sur WhatsApp qui répond aux questions des clients d'une agence immobilière.",
+      "detalhes_pt": "O PRISMA é um programa da Universidade de Brasília de incentivo à criação de startups. Ele capacita estudantes em métodos rápidos e enxutos, como Lean Startup, e em técnicas de design thinking, para que sejam capazes de transformar ideias em negócios.\n\nNo programa, trabalhei em um projeto com um cliente real do setor imobiliário: um sistema de agentes de IA que coordenava o atendimento de clientes pelo WhatsApp e respondia perguntas sobre os imóveis usando RAG (recuperação de informação) e MCP (Model Context Protocol). A solução foi construída com n8n, Supabase, Docker e APIs de modelos de linguagem, com um site hospedado na AWS.\n\nO projeto chegou à prova de conceito, sem ir para produção. Também produzimos um documento descrevendo o funcionamento do sistema, fizemos reuniões com empresas do Distrito Federal e apresentamos o projeto no festival Curicaca.\n\nFoi onde aprendi a desenvolver sistemas agênticos e os fundamentos de engenharia de IA.",
+      "detalhes_en": "PRISMA is a University of Brasília program that encourages students to create startups. It trains them in fast, lean methods such as Lean Startup, and in design thinking techniques, so they can turn ideas into businesses.\n\nIn the program I worked on a project for a real client in the real estate sector: a system of AI agents that coordinated customer service on WhatsApp and answered questions about properties using RAG (retrieval-augmented generation) and MCP (Model Context Protocol). It was built with n8n, Supabase, Docker, and language-model APIs, with a website hosted on AWS.\n\nThe project reached the proof-of-concept stage and was not put into production. We also wrote a document describing how the system works, met with companies in the Federal District, and presented the project at the Curicaca festival.\n\nThis is where I learned to build agentic systems and the fundamentals of AI engineering.",
+      "detalhes_fr": "PRISMA est un programme de l'Université de Brasília qui encourage la création de startups par les étudiants. Il les forme à des méthodes rapides et légères, comme le Lean Startup, et aux techniques de design thinking, afin qu'ils puissent transformer des idées en entreprises.\n\nDans le cadre du programme, j'ai travaillé sur un projet pour un client réel du secteur immobilier : un système d'agents d'IA qui coordonnait l'accueil des clients sur WhatsApp et répondait aux questions sur les biens grâce au RAG (génération augmentée par récupération) et au MCP (Model Context Protocol). La solution a été construite avec n8n, Supabase, Docker et des API de modèles de langage, avec un site hébergé sur AWS.\n\nLe projet a atteint le stade de preuve de concept, sans être mis en production. Nous avons aussi rédigé un document décrivant le fonctionnement du système, rencontré des entreprises du District fédéral et présenté le projet au festival Curicaca.\n\nC'est là que j'ai appris à développer des systèmes agentiques et les bases de l'ingénierie de l'IA."
+    },
+    {
+      "id": "software",
+      "secao": "habilidades",
+      "tags": [
+        "sempre"
+      ],
+      "titulo_en": "Software & Tools",
+      "titulo_pt": "Software e Ferramentas",
+      "texto_en": "Python, Docker, VHDL, RISC-V Assembly, C/C++, Linux, Git, LTspice, Quartus, AutoCAD, LaTeX.",
+      "texto_pt": "Python, Docker, VHDL, Assembly RISC-V, C/C++, Linux, Git, LTspice, Quartus, AutoCAD, LaTeX.",
+      "titulo_fr": "Logiciels et outils",
+      "texto_fr": "Python, Docker, VHDL, assembleur RISC-V, C/C++, Linux, Git, LTspice, Quartus, AutoCAD, LaTeX."
+    },
+    {
+      "id": "robotica_stack",
+      "secao": "habilidades",
+      "tags": [
+        "robotica",
+        "drones",
+        "visao",
+        "controle",
+        "ros",
+        "simulacao",
+        "humanoides"
+      ],
+      "titulo_en": "Robotics",
+      "titulo_pt": "Robótica",
+      "texto_en": "ROS 2, PX4, Gazebo, MuJoCo, OpenCV, Raspberry Pi.",
+      "texto_pt": "ROS 2, PX4, Gazebo, MuJoCo, OpenCV, Raspberry Pi.",
+      "titulo_fr": "Robotique",
+      "texto_fr": "ROS 2, PX4, Gazebo, MuJoCo, OpenCV, Raspberry Pi."
+    },
+    {
+      "id": "ia_stack",
+      "secao": "habilidades",
+      "tags": [
+        "ia",
+        "llm",
+        "agentes",
+        "vlm"
+      ],
+      "titulo_en": "AI Engineering",
+      "titulo_pt": "Engenharia de IA",
+      "titulo_fr": "Ingénierie de l'IA",
+      "texto_en": "AI agents, RAG, MCP, LLM/VLM APIs (Gemini), n8n, Supabase, AWS.",
+      "texto_pt": "Agentes de IA, RAG, MCP, APIs de LLMs/VLMs (Gemini), n8n, Supabase, AWS.",
+      "texto_fr": "Agents d'IA, RAG, MCP, API de LLMs/VLMs (Gemini), n8n, Supabase, AWS."
+    },
+    {
+      "id": "hardware",
+      "secao": "habilidades",
+      "tags": [
+        "embarcados",
+        "robotica",
+        "drones",
+        "prototipagem"
+      ],
+      "titulo_en": "Hardware & Prototyping",
+      "titulo_pt": "Hardware e Prototipagem",
+      "texto_en": "Embedded systems (Arduino), circuit design, CNC machining, woodworking, FPV drone assembly and piloting.",
+      "texto_pt": "Sistemas embarcados (Arduino), projeto de circuitos, usinagem CNC, marcenaria, montagem e pilotagem de drones FPV.",
+      "titulo_fr": "Matériel et prototypage",
+      "texto_fr": "Systèmes embarqués (Arduino), conception de circuits, usinage CNC, menuiserie, assemblage et pilotage de drones FPV.",
+      "se_presente": "fpv",
+      "alt_texto_en": "Embedded systems (Arduino), circuit design, CNC machining, woodworking.",
+      "alt_texto_pt": "Sistemas embarcados (Arduino), projeto de circuitos, usinagem CNC, marcenaria.",
+      "alt_texto_fr": "Systèmes embarqués (Arduino), conception de circuits, usinage CNC, menuiserie."
+    },
+    {
+      "id": "portugues",
+      "secao": "idiomas",
+      "tags": [
+        "sempre"
+      ],
+      "titulo_en": "Portuguese",
+      "titulo_pt": "Português",
+      "texto_en": "Native",
+      "texto_pt": "Nativo",
+      "titulo_fr": "Portugais",
+      "texto_fr": "Langue maternelle"
+    },
+    {
+      "id": "ingles",
+      "secao": "idiomas",
+      "tags": [
+        "sempre"
+      ],
+      "titulo_en": "English",
+      "titulo_pt": "Inglês",
+      "texto_en": "CEFR C1 (DET 135)",
+      "texto_pt": "C1 no QECR (DET 135)",
+      "titulo_fr": "Anglais",
+      "texto_fr": "C1 du CECRL (DET 135)"
+    },
+    {
+      "id": "frances",
+      "secao": "idiomas",
+      "tags": [
+        "sempre"
+      ],
+      "titulo_en": "French",
+      "titulo_pt": "Francês",
+      "texto_en": "B2 (DELF B2 taken, result pending)",
+      "texto_pt": "B2 (DELF B2 realizado, aguardando resultado)",
+      "titulo_fr": "Français",
+      "texto_fr": "B2 (DELF B2 passé, résultat en attente)"
+    },
+    {
+      "id": "fapdf_destaque",
+      "secao": "premios",
+      "tags": [
+        "sempre",
+        "academico"
+      ],
+      "datas": "2023",
+      "texto_en": "Highlight Student of the Public School Network, 1st place, FAPDF.",
+      "texto_pt": "Aluno Destaque da Rede Pública de Ensino, 1º lugar, FAPDF.",
+      "texto_fr": "Élève distingué du réseau d'enseignement public, 1re place, FAPDF."
+    },
+    {
+      "id": "unb_destaque",
+      "secao": "premios",
+      "tags": [
+        "sempre",
+        "academico"
+      ],
+      "datas": "2023",
+      "texto_en": "Highlight in Exact Sciences and Engineering, 29th Scientific Initiation Congress (CIC DF).",
+      "texto_pt": "Destaque na Área de Exatas e Engenharias, 29º Congresso de Iniciação Científica (CIC DF).",
+      "texto_fr": "Distinction en sciences exactes et ingénierie, 29e Congrès d'initiation scientifique (CIC DF)."
+    },
+    {
+      "id": "jornada_foguetes_2023",
+      "secao": "premios",
+      "tags": [
+        "aeroespacial",
+        "competicao"
+      ],
+      "datas": "2023",
+      "texto_en": "Champion team, 35th Jornada de Foguetes, SAB / AEB.",
+      "texto_pt": "Equipe campeã, 35ª Jornada de Foguetes, SAB / AEB.",
+      "texto_fr": "Équipe championne, 35e Jornada de Foguetes, SAB / AEB."
+    },
+    {
+      "id": "mobfog_2023",
+      "secao": "premios",
+      "tags": [
+        "aeroespacial",
+        "competicao"
+      ],
+      "datas": "2023",
+      "texto_en": "Bronze medal, Mostra Brasileira de Foguetes, SAB / AEB.",
+      "texto_pt": "Medalha de bronze, Mostra Brasileira de Foguetes, SAB / AEB.",
+      "texto_fr": "Médaille de bronze, Mostra Brasileira de Foguetes, SAB / AEB."
+    },
+    {
+      "id": "oba",
+      "secao": "premios",
+      "tags": [
+        "aeroespacial",
+        "olimpiada",
+        "academico"
+      ],
+      "datas": "2021 – 2023",
+      "texto_en": "Olimpíada Brasileira de Astronomia e Astronáutica (SAB / AEB): gold medals (2021, 2022) and bronze medal (2023).",
+      "texto_pt": "Olimpíada Brasileira de Astronomia e Astronáutica (SAB / AEB): medalhas de ouro (2021, 2022) e de bronze (2023).",
+      "texto_fr": "Olimpíada Brasileira de Astronomia e Astronáutica (SAB / AEB) : médailles d'or (2021, 2022) et de bronze (2023)."
+    },
+    {
+      "id": "fenadante_2022",
+      "secao": "premios",
+      "tags": [
+        "inovacao",
+        "academico"
+      ],
+      "datas": "2022",
+      "texto_en": "Innovation highlight at FeNaDANTE, Helena Bonciani Nader award.",
+      "texto_pt": "Destaque em Inovação na FeNaDANTE, prêmio Helena Bonciani Nader.",
+      "texto_fr": "Distinction en innovation à la FeNaDANTE, prix Helena Bonciani Nader."
+    },
+    {
+      "id": "jornada_foguetes_2022",
+      "secao": "premios",
+      "tags": [
+        "aeroespacial",
+        "competicao"
+      ],
+      "datas": "2022",
+      "texto_en": "Champion team, Jornada de Foguetes, SAB / AEB.",
+      "texto_pt": "Equipe campeã, Jornada de Foguetes, SAB / AEB.",
+      "texto_fr": "Équipe championne, Jornada de Foguetes, SAB / AEB."
+    },
+    {
+      "id": "escoteiros_tesoureiro",
+      "secao": "voluntariado",
+      "tags": [
+        "sempre",
+        "voluntariado",
+        "lideranca",
+        "gestao",
+        "financas"
+      ],
+      "datas_en": "Jan 2025 – Jan 2026",
+      "datas_pt": "jan. 2025 – jan. 2026",
+      "datas_fr": "janv. 2025 – janv. 2026",
+      "titulo_en": "Treasurer, Federal District Regional Team – Scouts of Brazil",
+      "titulo_pt": "Tesoureiro da Equipe Regional do DF – Escoteiros do Brasil",
+      "titulo_fr": "Trésorier de l'équipe régionale du District fédéral – Scouts du Brésil",
+      "texto_en": "Cash management for the Rover Scout section's activities in the Federal District region; helped design and coordinate the activities.",
+      "texto_pt": "Gestão de caixa das atividades do Ramo Pioneiro da região do DF; apoio na construção e coordenação das atividades.",
+      "texto_fr": "Gestion de la trésorerie des activités de la branche Route dans la région du District fédéral ; participation à la conception et à la coordination des activités.",
+      "detalhes_pt": "De janeiro de 2025 a janeiro de 2026 fui tesoureiro da Equipe Regional do DF dos Escoteiros do Brasil. Cuidava da gestão de caixa das atividades do Ramo Pioneiro da região e ajudava a construir e coordenar essas atividades.",
+      "detalhes_en": "From January 2025 to January 2026 I was treasurer of the Federal District Regional Team of the Scouts of Brazil. I managed the cash for the region's Rover Scout section activities and helped design and coordinate those activities.",
+      "detalhes_fr": "De janvier 2025 à janvier 2026, j'ai été trésorier de l'équipe régionale du District fédéral des Scouts du Brésil. Je gérais la trésorerie des activités de la branche Route de la région et participais à la conception et à la coordination de ces activités."
+    },
+    {
+      "id": "fpv",
+      "secao": "interesses",
+      "tags": [
+        "drones",
+        "robotica",
+        "audiovisual"
+      ],
+      "datas_en": "since 2023",
+      "datas_pt": "desde 2023",
+      "datas_fr": "depuis 2023",
+      "titulo_en": "FPV Drone Piloting",
+      "titulo_pt": "Pilotagem de Drones FPV",
+      "titulo_fr": "Pilotage de drones FPV",
+      "texto_en": "I build and tune my own FPV drones (Betaflight) and have used them for audiovisual production.",
+      "texto_pt": "Monto e configuro meus próprios drones FPV (Betaflight) e já os usei em produção audiovisual.",
+      "texto_fr": "Je construis et configure mes propres drones FPV (Betaflight) et les ai utilisés pour de la production audiovisuelle.",
+      "curto_en": "Build and tune my own FPV drones (Betaflight); aerial footage for audiovisual production.",
+      "curto_pt": "Monto e configuro meus próprios drones FPV (Betaflight); filmagem aérea para produção audiovisual.",
+      "curto_fr": "Construction et réglage de mes propres drones FPV (Betaflight) ; prises de vue aériennes pour la production audiovisuelle.",
+      "se_presente": "audiovisual_freelance",
+      "alt_texto_en": "I build and tune my own FPV drones (Betaflight).",
+      "alt_texto_pt": "Monto e configuro meus próprios drones FPV (Betaflight).",
+      "alt_texto_fr": "Je construis et configure mes propres drones FPV (Betaflight).",
+      "alt_curto_en": "Build and tune my own FPV drones (Betaflight).",
+      "alt_curto_pt": "Monto e configuro meus próprios drones FPV (Betaflight).",
+      "alt_curto_fr": "Construction et réglage de mes propres drones FPV (Betaflight).",
+      "detalhes_pt": "Piloto drones FPV desde 2023. Monto meus próprios drones, da solda dos componentes à configuração da controladora no Betaflight, e uso essa experiência também em produção audiovisual, com filmagens aéreas.\n\nPilotar e montar FPV me deu uma intuição prática de dinâmica de voo e de como cada componente afeta o comportamento do drone, o que complementa diretamente meu trabalho com drones autônomos na EDRA.",
+      "detalhes_en": "I have been flying FPV drones since 2023. I build my own drones, from soldering the components to configuring the flight controller in Betaflight, and I have also used them in audiovisual production for aerial footage.\n\nFlying and building FPV drones gave me a practical intuition for flight dynamics and for how each component affects the drone's behavior, which directly complements my work on autonomous drones at EDRA.",
+      "detalhes_fr": "Je pilote des drones FPV depuis 2023. Je construis mes propres drones, de la soudure des composants à la configuration du contrôleur de vol dans Betaflight, et je les ai aussi utilisés en production audiovisuelle pour des prises de vue aériennes.\n\nPiloter et construire des drones FPV m'a donné une intuition pratique de la dynamique de vol et de l'influence de chaque composant sur le comportement du drone, ce qui complète directement mon travail sur les drones autonomes à l'EDRA."
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import Media from '../../components/Media.astro';
+import { item, campo, rich, paragrafos } from '../../lib/banco';
+import { langPaths, href, tr, type Lang } from '../../lib/i18n';
+import { hobbies, otherInterests, ui } from '../../data/site';
+
+export const getStaticPaths = langPaths;
+const { lang } = Astro.props as { lang: Lang };
+---
+<Layout lang={lang} title={tr(ui.hobbiesTitle, lang)} description={tr(ui.hobbiesLead, lang)} path="hobbies">
+  <header class="page-head">
+    <a class="back" href={href(lang, '')}>{tr(ui.back, lang)}</a>
+    <p class="label" style="margin-top:28px">{tr(ui.nav.hobbies, lang)}</p>
+    <h1>{tr(ui.hobbiesTitle, lang)}</h1>
+    <p class="lead">{tr(ui.hobbiesLead, lang)}</p>
+  </header>
+  {hobbies.map((h, i) => {
+    const extra = h.bancoId ? paragrafos(campo(item(h.bancoId), 'detalhes', lang)) : [];
+    return (
+      <section class="sec">
+        <div class="sec-head">
+          <span class="sec-n">{String(i + 1).padStart(2, '0')}</span>
+          <h2 class="sec-title">{tr(h.title, lang)}</h2>
+        </div>
+        <div class="sec-body">
+          <Media media={h.media} lang={lang} ratio="16/9" sizes="(max-width: 860px) 100vw, 860px" />
+          <div class="prose" style="margin-top:28px">
+            {(extra.length ? extra : [tr(h.text, lang)]).map((p) => <p class="lead" set:html={rich(p)} />)}
+          </div>
+          <p class="label">{tr(h.meta, lang)}</p>
+        </div>
+      </section>
+    );
+  })}
+  <section class="sec">
+    <div class="sec-head"><span class="sec-n">{String(hobbies.length + 1).padStart(2, '0')}</span><h2 class="sec-title">{tr(ui.alsoInto, lang)}</h2></div>
+    <div class="sec-body"><p class="also">{otherInterests.map((o) => <span class="also-item">{tr(o, lang)}</span>)}</p></div>
+  </section>
+</Layout>

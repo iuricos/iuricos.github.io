@@ -1,0 +1,40 @@
+---
+import { getCollection } from 'astro:content';
+import { Image } from 'astro:assets';
+import Layout from '../../../layouts/Layout.astro';
+import { langPaths, href, tr, fmtDate, type Lang } from '../../../lib/i18n';
+import { ui } from '../../../data/site';
+
+export const getStaticPaths = langPaths;
+const { lang } = Astro.props as { lang: Lang };
+const posts = (await getCollection('blog', ({ data }) => import.meta.env.DEV || !data.draft))
+  .sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
+---
+<Layout lang={lang} title={tr(ui.blogTitle, lang)} description={tr(ui.blogLead, lang)} path="blog">
+  <header class="page-head">
+    <a class="back" href={href(lang, '')}>{tr(ui.back, lang)}</a>
+    <p class="label" style="margin-top:28px">Blog</p>
+    <h1>{tr(ui.blogTitle, lang)}</h1>
+    <p class="lead">{tr(ui.blogLead, lang)}</p>
+  </header>
+  {posts.length === 0 ? <p class="empty">{tr(ui.noPosts, lang)}</p> : (
+    <ul class="posts" style="margin-bottom:80px">
+      {posts.map((p) => (
+        <li>
+          <a class="post-row" href={href(lang, `blog/${p.id}`)}>
+            <div>
+              <span class="label meta">
+                <span class="cat">{p.data.category}</span> · {fmtDate(p.data.date, lang)}
+                {p.data.lang !== lang && <> · {p.data.lang.toUpperCase()}</>}
+                {p.data.draft && <> · RASCUNHO</>}
+              </span>
+              <h3>{p.data.title}</h3>
+              <p>{p.data.summary}</p>
+            </div>
+            {p.data.cover && <div class="thumb"><Image src={p.data.cover} alt={p.data.coverAlt ?? ''} class="media" widths={[400, 800]} sizes="200px" /></div>}
+          </a>
+        </li>
+      ))}
+    </ul>
+  )}
+</Layout>

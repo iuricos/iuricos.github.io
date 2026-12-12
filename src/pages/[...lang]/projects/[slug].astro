@@ -1,0 +1,79 @@
+---
+import Layout from '../../../layouts/Layout.astro';
+import Media from '../../../components/Media.astro';
+import { item, campo, rich, paragrafos } from '../../../lib/banco';
+import { LANGS, href, tr, type Lang } from '../../../lib/i18n';
+import { projects, categories, ui, skillLabel, type Project } from '../../../data/site';
+
+export function getStaticPaths() {
+  return LANGS.flatMap((lang) =>
+    projects.map((project) => ({
+      params: { lang: lang === 'pt' ? undefined : lang, slug: project.slug },
+      props: { lang, project },
+    }))
+  );
+}
+const { lang, project: p } = Astro.props as { lang: Lang; project: Project };
+const it = item(p.id);
+const titulo = tr(p.name, lang);
+const simples = campo(it, 'simples', lang);
+const corpo = paragrafos(campo(it, 'detalhes', lang) || campo(it, 'texto', lang));
+const datas = campo(it, 'datas', lang);
+const skill = (s: string) => skillLabel(s, lang);
+const outros = projects.filter((x) => x.slug !== p.slug).slice(0, 3);
+---
+<Layout lang={lang} title={titulo} description={simples || campo(it, 'curto', lang)} path={`projects/${p.slug}`}>
+  <header class="page-head">
+    <a class="back" href={href(lang, '') + '#projects'}>{tr(ui.allProjects, lang)}</a>
+    <p class="label" style="margin-top:28px"><span class="cat" style="color:var(--accent)">{tr(categories[p.category], lang)}</span> · {datas || p.year}</p>
+    <h1>{titulo}</h1>
+  </header>
+
+  <div class="project-hero"><Media media={p.cover} lang={lang} ratio="16/8" eager sizes="(max-width: 1180px) 100vw, 1100px" /></div>
+
+  {simples && (
+    <div class="plain">
+      <span class="label">{tr(ui.plain, lang)}</span>
+      <p>{simples}</p>
+    </div>
+  )}
+
+  <div class="project-body">
+    <div class="prose">{corpo.map((par) => <p set:html={rich(par)} />)}</div>
+    <aside>
+      <dl>
+        <dt class="label">{lang === 'pt' ? 'Período' : lang === 'fr' ? 'Période' : 'When'}</dt>
+        <dd>{datas || p.year}</dd>
+        <dt class="label">{tr(ui.stack, lang)}</dt>
+        <dd><ul class="chips">{p.stack.map((s) => <li>{skill(s)}</li>)}</ul></dd>
+      </dl>
+    </aside>
+  </div>
+
+  {p.media && p.media.length > 0 && (
+    <section class="project-media">
+      {p.media.map((m) => (
+        <figure>
+          <Media media={m} lang={lang} controls sizes="(max-width: 860px) 100vw, 560px" />
+          <figcaption>{tr(m.alt, lang)}</figcaption>
+        </figure>
+      ))}
+    </section>
+  )}
+
+  <section class="sec" style="padding-bottom:40px">
+    <div class="sec-head"><h2 class="sec-title" style="font-size:34px">{tr(ui.nav.projects, lang)}</h2></div>
+    <div class="cards compact">
+      {outros.map((o) => {
+        const oi = item(o.id);
+        return (
+          <a class="card" href={href(lang, `projects/${o.slug}`)}>
+            <div class="media-wrap"><Media media={o.cover} lang={lang} ratio="16/10" sizes="380px" /></div>
+            <div class="meta"><span class="label cat">{tr(categories[o.category], lang)}</span><span class="label">{o.year}</span></div>
+            <h3>{tr(o.name, lang)}</h3>
+          </a>
+        );
+      })}
+    </div>
+  </section>
+</Layout>

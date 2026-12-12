@@ -1,0 +1,162 @@
+---
+import { existsSync } from 'node:fs';
+import { join } from 'node:path';
+import Layout from '../../layouts/Layout.astro';
+import Section from '../../components/Section.astro';
+import Media from '../../components/Media.astro';
+import ProjectCard from '../../components/ProjectCard.astro';
+import Entry from '../../components/Entry.astro';
+import Spiral from '../../components/Spiral.astro';
+import Logo from '../../components/Logo.astro';
+import { porSecao, campo, rich } from '../../lib/banco';
+import { langPaths, tr, href, asset, type Lang } from '../../lib/i18n';
+import { config, ui, about, news, skills, skillLabel, projects, hobbies, otherInterests, headerMark } from '../../data/site';
+
+export const getStaticPaths = langPaths;
+const { lang } = Astro.props as { lang: Lang };
+
+const cv = tr(config.cv, lang);
+const temCv = cv && existsSync(join(process.cwd(), 'public', cv));
+const skill = (s: string) => skillLabel(s, lang);
+
+const destaque = projects.filter((p) => p.featured);
+const outros = projects.filter((p) => !p.featured);
+const equipes = porSecao('atividades').filter((i) => i.id !== 'edra_busca_pouso');
+let n = 0;
+const num = () => ++n;
+---
+<Layout lang={lang} home>
+  <!-- Topo -->
+  <section class="hero">
+    <div class="frame"><span class="c1"></span><span class="c2"></span>
+      <Media media={{ image: config.photo, alt: { pt: `Foto de ${config.name}`, en: `Photo of ${config.name}`, fr: `Photo de ${config.name}` } }} lang={lang} ratio="4/5" eager sizes="300px" />
+    </div>
+    <div>
+      <span class="label">{tr(ui.kicker, lang)}</span>
+      <h1>Iuri <em>Cavalcante</em></h1>
+      <p class="lead">{tr(ui.lede, lang)}</p>
+      <div class="actions">
+        {temCv && <a class="btn" href={asset(cv)}>{tr(ui.cv, lang)} <small>PDF</small></a>}
+        <a href={`mailto:${config.email}`}>E-mail</a>
+        <a href={config.linkedin} rel="me">LinkedIn</a>
+        <a href={config.lattes} rel="me">Lattes</a>
+        {config.github && <a href={config.github} rel="me">GitHub</a>}
+      </div>
+    </div>
+  </section>
+  <div class="strip"><span class="mono">{config.place.toUpperCase()}</span><span class="mono">{config.coords}</span></div>
+
+  <!-- Sobre -->
+  <Section id="about" n={num()} title={tr(ui.nav.about, lang)}>
+    <div class="about-grid">
+      <div class="prose reveal">{tr(about.paragraphs, lang).map((p) => <p class="lead" set:html={rich(p)} />)}</div>
+      {headerMark === 'spiral' ? (
+        <figure class="spiral sunflower-fig">
+          <Logo size="100%" seeds={320} rate={14} />
+          <figcaption class="mono"><span>θ<sub>n</sub> = n · 137,5°</span><span>r<sub>n</sub> ∝ √n</span></figcaption>
+        </figure>
+      ) : <Spiral />}
+    </div>
+    <div class="facts reveal">
+      {about.facts.map((f) => (
+        <div>
+          <span class="label">{tr(ui[f.label as 'now' | 'before' | 'interests'], lang)}</span>
+          <h3>{tr(f.title, lang)}</h3>
+          {tr(f.sub, lang) && <p>{tr(f.sub, lang)}</p>}
+        </div>
+      ))}
+    </div>
+  </Section>
+
+  <!-- Agora -->
+  <Section id="now" n={num()} title={tr(ui.nav.now, lang)}>
+    <ul class="rows">
+      {news.map((x) => (
+        <li class="reveal">
+          <span class:list={['when', { now: x.now }]}>{x.now && <span class="dot" />}{tr(x.date, lang)}</span>
+          <p>{tr(x.text, lang)}</p>
+        </li>
+      ))}
+    </ul>
+  </Section>
+
+  <!-- Projetos -->
+  <Section id="projects" n={num()} title={tr(ui.nav.projects, lang)}>
+    <div class="cards">{destaque.map((p) => <ProjectCard project={p} lang={lang} />)}</div>
+    {outros.length > 0 && <div class="cards compact" style="margin-top:48px">{outros.map((p) => <ProjectCard project={p} lang={lang} compact />)}</div>}
+  </Section>
+
+  <!-- Pesquisa -->
+  <Section id="research" n={num()} title={tr(ui.nav.research, lang)}>
+    <div class="entries">{porSecao('pesquisa').map((i) => <Entry item={i} lang={lang} />)}</div>
+  </Section>
+
+  <!-- Trajetória -->
+  <Section id="path" n={num()} title={tr(ui.nav.path, lang)}>
+    <p class="label subhead">{tr(ui.teams, lang)}</p>
+    <div class="entries">{equipes.map((i) => <Entry item={i} lang={lang} />)}</div>
+    <p class="label subhead">{tr(ui.work, lang)}</p>
+    <div class="entries">{porSecao('experiencia').map((i) => <Entry item={i} lang={lang} />)}</div>
+    <p class="label subhead">{tr(ui.volunteer, lang)}</p>
+    <div class="entries">{porSecao('voluntariado').map((i) => <Entry item={i} lang={lang} />)}</div>
+    <p class="label subhead">{tr(ui.education, lang)}</p>
+    <div class="entries">{porSecao('formacao').map((i) => <Entry item={i} lang={lang} />)}</div>
+  </Section>
+
+  <!-- Fora do lab -->
+  <Section id="hobbies" n={num()} title={tr(ui.hobbiesTitle, lang)}>
+    <div class="hobbies">
+      {hobbies.map((h) => (
+        <article class="hobby reveal">
+          <Media media={h.media} lang={lang} ratio="16/10" sizes="(max-width: 700px) 100vw, 460px" />
+          <div class="in">
+            <h3>{tr(h.title, lang)}</h3>
+            <p>{tr(h.text, lang)}</p>
+            <span class="label">{tr(h.meta, lang)}</span>
+          </div>
+        </article>
+      ))}
+    </div>
+    <p class="also reveal"><span class="label">{tr(ui.alsoInto, lang)}</span>{otherInterests.map((o) => <span class="also-item">{tr(o, lang)}</span>)}</p>
+    <a class="more" href={href(lang, 'hobbies')}>{tr(ui.seeHobbies, lang)}</a>
+  </Section>
+
+  <!-- Prêmios -->
+  <Section id="awards" n={num()} title={tr(ui.nav.awards, lang)}>
+    <ul class="rows">
+      {porSecao('premios').map((i) => (
+        <li class="reveal"><span class="when">{campo(i, 'datas', lang)}</span><p>{campo(i, 'texto', lang)}</p></li>
+      ))}
+    </ul>
+  </Section>
+
+  <!-- Competências -->
+  <Section id="skills" n={num()} title={tr(ui.nav.skills, lang)}>
+    <div class="skills">
+      {skills.map((g) => (
+        <div class="skill-group reveal">
+          <h3>{tr(g.title, lang)}</h3>
+          <ul class="chips">{g.items.map((s) => <li>{skill(s)}</li>)}</ul>
+        </div>
+      ))}
+      <div class="skill-group reveal">
+        <h3>{tr(ui.languages, lang)}</h3>
+        <div class="skills-langs">
+          {porSecao('idiomas').map((i) => <span><b>{campo(i, 'titulo', lang)}</b> · {campo(i, 'texto', lang)}</span>)}
+        </div>
+      </div>
+    </div>
+  </Section>
+
+  <!-- Contato -->
+  <Section id="contact" n={num()} title={tr(ui.nav.contact, lang)}>
+    <p class="lead reveal" style="margin-top:0">{tr(ui.contactLead, lang)}</p>
+    <a class="contact-big" href={`mailto:${config.email}`}>{config.email}</a>
+    <div class="contact-links">
+      <a href={config.linkedin} rel="me">LinkedIn</a>
+      <a href={config.lattes} rel="me">Lattes</a>
+      {config.github && <a href={config.github} rel="me">GitHub</a>}
+      {temCv && <a href={asset(cv)}>{tr(ui.cv, lang)} (PDF)</a>}
+    </div>
+  </Section>
+</Layout>

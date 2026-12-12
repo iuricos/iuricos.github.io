@@ -1,0 +1,12 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { href } from '../lib/i18n';
+---
+<Layout lang="pt" title="404">
+  <header class="page-head">
+    <p class="label">404</p>
+    <h1>Fora da rota.</h1>
+    <p class="lead">Esta página não existe. · This page doesn’t exist. · Cette page n’existe pas.</p>
+    <a class="more" href={href('pt', '')}>Início</a>
+  </header>
+</Layout>

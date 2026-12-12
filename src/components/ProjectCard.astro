@@ -1,0 +1,16 @@
+---
+import Media from './Media.astro';
+import { item, campo } from '../lib/banco';
+import { href, tr, type Lang } from '../lib/i18n';
+import { categories, ui, type Project } from '../data/site';
+interface Props { project: Project; lang: Lang; compact?: boolean }
+const { project: p, lang, compact = false } = Astro.props;
+const it = item(p.id);
+---
+<a class="card reveal" href={href(lang, `projects/${p.slug}`)}>
+  <div class="media-wrap"><Media media={p.cover} lang={lang} ratio="16/10" sizes={compact ? '(max-width: 640px) 100vw, 380px' : '(max-width: 640px) 100vw, 560px'} /></div>
+  <div class="meta"><span class="label cat">{tr(categories[p.category], lang)}</span><span class="label">{p.year}</span></div>
+  <h3>{tr(p.name, lang)}</h3>
+  <p>{campo(it, 'simples', lang) || campo(it, 'curto', lang)}</p>
+  {!compact && <span class="go">{tr(ui.readMore, lang)}</span>}
+</a>

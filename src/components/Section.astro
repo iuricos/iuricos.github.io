@@ -1,0 +1,11 @@
+---
+interface Props { id: string; n: number; title: string }
+const { id, n, title } = Astro.props;
+---
+<section id={id} class="sec" data-spy>
+  <div class="sec-head">
+    <span class="sec-n">{String(n).padStart(2, '0')}</span>
+    <h2 class="sec-title">{title}</h2>
+  </div>
+  <div class="sec-body"><slot /></div>
+</section>

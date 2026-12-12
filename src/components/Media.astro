@@ -1,0 +1,52 @@
+---
+// Mostra uma foto (otimizada), um vídeo curto, um vídeo do YouTube
+// ou, se o arquivo ainda não existir, um espaço reservado.
+import { Image } from 'astro:assets';
+import type { ImageMetadata } from 'astro';
+import { existsSync } from 'node:fs';
+import { join } from 'node:path';
+import type { Media } from '../data/site';
+import { tr, asset, type Lang } from '../lib/i18n';
+
+interface Props {
+  media: Media;
+  lang: Lang;
+  ratio?: string; // ex.: '16/10'; vazio = proporção natural da foto
+  sizes?: string;
+  eager?: boolean;
+  class?: string;
+  controls?: boolean;
+}
+const { media, lang, ratio, sizes = '(max-width: 800px) 100vw, 800px', eager = false, controls = false, class: cls = '' } = Astro.props;
+
+const imagens = import.meta.glob<{ default: ImageMetadata }>(
+  '/src/assets/media/**/*.{jpg,jpeg,png,webp,avif,gif,JPG,JPEG,PNG,WEBP}',
+  { eager: true }
+);
+const alt = tr(media.alt, lang);
+const img = media.image ? imagens[`/src/assets/media/${media.image}`]?.default : undefined;
+const temVideo = media.video ? existsSync(join(process.cwd(), 'public', 'media', 'videos', media.video)) : false;
+const esperado = media.image ? `src/assets/media/${media.image}` : media.video ? `public/media/videos/${media.video}` : 'YouTube: youtube = "id"';
+const tipo = media.video || media.youtube !== undefined && !media.image ? 'video' : 'photo';
+const style = ratio ? `aspect-ratio:${ratio}` : undefined;
+const dev = import.meta.env.DEV;
+---
+{img ? (
+  <Image src={img} alt={alt} sizes={sizes} widths={[480, 800, 1200, 1600]} loading={eager ? 'eager' : 'lazy'} class={`media ${cls}`} style={style} data-full={img.src} />
+) : temVideo ? (
+  <video class={`media ${cls}`} style={style} src={asset(`media/videos/${media.video}`)} muted loop playsinline autoplay={!controls} controls={controls} preload="metadata" aria-label={alt}></video>
+) : media.youtube ? (
+  <div class={`media yt ${cls}`} style={style || 'aspect-ratio:16/9'}>
+    <iframe src={`https://www.youtube-nocookie.com/embed/${media.youtube}`} title={alt} loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+  </div>
+) : (
+  <div class={`media ph ${cls}`} style={style || 'aspect-ratio:4/3'} role="img" aria-label={alt}>
+    <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true">
+      {tipo === 'video'
+        ? <><rect x="3" y="5" width="14" height="14" rx="2"/><path d="m17 10 4-2v8l-4-2"/></>
+        : <><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></>}
+    </svg>
+    <span class="ph-alt">{alt}</span>
+    {dev && <code class="ph-file">{esperado}</code>}
+  </div>
+)}
