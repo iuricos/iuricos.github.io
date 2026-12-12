@@ -128,15 +128,15 @@
       "titulo_en": "Teaching Assistant (paid), Electronics Laboratory – Department of Electrical Engineering (ENE), UnB",
       "titulo_pt": "Monitor Remunerado, Laboratório de Eletrônica – Departamento de Engenharia Elétrica (ENE), UnB",
       "titulo_fr": "Moniteur (rémunéré), Laboratoire d'électronique – Département de génie électrique (ENE), UnB",
-      "texto_en": "Graded lab reports and supported students during electronics experiments. Supervised by Prof. Marcelo Lopes.",
-      "texto_pt": "Correção de relatórios e apoio aos alunos durante os experimentos de eletrônica. Supervisão do Prof. Marcelo Lopes.",
-      "texto_fr": "Correction de comptes rendus et accompagnement des étudiants pendant les travaux pratiques d'électronique. Sous la supervision du Prof. Marcelo Lopes.",
-      "curto_en": "Graded lab reports and answered students' questions during electronics experiments.",
-      "curto_pt": "Correção de relatórios e esclarecimento de dúvidas dos alunos nos experimentos de eletrônica.",
-      "curto_fr": "Correction de comptes rendus et réponses aux questions des étudiants pendant les TP d'électronique.",
-      "detalhes_pt": "No semestre 2026.2 fui monitor remunerado da disciplina de Laboratório de Eletrônica do Departamento de Engenharia Elétrica (ENE) da UnB, sob supervisão do Prof. Marcelo Lopes. Corrigia os relatórios dos alunos e tirava dúvidas durante os experimentos.",
-      "detalhes_en": "In the 2026.2 semester I was a paid teaching assistant for the Electronics Laboratory course at the Department of Electrical Engineering (ENE), University of Brasília, supervised by Prof. Marcelo Lopes. I graded students' lab reports and answered their questions during experiments.",
-      "detalhes_fr": "Au semestre 2026.2, j'ai été moniteur rémunéré du cours de Laboratoire d'électronique du Département de génie électrique (ENE) de l'Université de Brasília, sous la supervision du Prof. Marcelo Lopes. Je corrigeais les comptes rendus des étudiants et répondais à leurs questions pendant les expériences."
+      "texto_en": "Graded lab reports and supported students during electronics experiments, reading datasheets and using multimeters and oscilloscopes. Supervised by Prof. Marcelo Lopes.",
+      "texto_pt": "Correção de relatórios e apoio aos alunos durante os experimentos de eletrônica, com leitura de datasheets e uso de multímetro e osciloscópio. Supervisão do Prof. Marcelo Lopes.",
+      "texto_fr": "Correction de comptes rendus et accompagnement des étudiants pendant les travaux pratiques d'électronique, avec lecture de datasheets et utilisation du multimètre et de l'oscilloscope. Sous la supervision du Prof. Marcelo Lopes.",
+      "curto_en": "Supported students in electronics experiments: datasheets, multimeter and oscilloscope; graded lab reports.",
+      "curto_pt": "Apoio aos alunos nos experimentos de eletrônica: leitura de datasheets, multímetro e osciloscópio; correção de relatórios.",
+      "curto_fr": "Accompagnement des étudiants en TP d'électronique : datasheets, multimètre et oscilloscope ; correction de comptes rendus.",
+      "detalhes_pt": "No semestre 2026.2 fui monitor remunerado da disciplina de Laboratório de Eletrônica do Departamento de Engenharia Elétrica (ENE) da UnB, sob supervisão do Prof. Marcelo Lopes. Corrigia os relatórios dos alunos e tirava dúvidas durante os experimentos. Foi onde ganhei prática com leitura de datasheets e com multímetro e osciloscópio na bancada.",
+      "detalhes_en": "In the 2026.2 semester I was a paid teaching assistant for the Electronics Laboratory course at the Department of Electrical Engineering (ENE), University of Brasília, supervised by Prof. Marcelo Lopes. I graded students' lab reports and answered their questions during experiments. It is where I got hands-on practice reading datasheets and using multimeters and oscilloscopes at the bench.",
+      "detalhes_fr": "Au semestre 2026.2, j'ai été moniteur rémunéré du cours de Laboratoire d'électronique du Département de génie électrique (ENE) de l'Université de Brasília, sous la supervision du Prof. Marcelo Lopes. Je corrigeais les comptes rendus des étudiants et répondais à leurs questions pendant les expériences. C'est là que j'ai acquis la pratique de la lecture de datasheets et de l'utilisation du multimètre et de l'oscilloscope."
     },
     {
       "id": "audiovisual_freelance",
@@ -432,6 +432,23 @@
       "alt_texto_en": "Embedded systems (Arduino), circuit design, CNC machining, woodworking.",
       "alt_texto_pt": "Sistemas embarcados (Arduino), projeto de circuitos, usinagem CNC, marcenaria.",
       "alt_texto_fr": "Systèmes embarqués (Arduino), conception de circuits, usinage CNC, menuiserie."
+    },
+    {
+      "id": "bancada_controle",
+      "secao": "habilidades",
+      "tags": [
+        "eletronica",
+        "controle",
+        "instrumentacao",
+        "bancada",
+        "automacao"
+      ],
+      "titulo_en": "Bench & Control",
+      "titulo_pt": "Bancada e Controle",
+      "titulo_fr": "Banc d'essai et commande",
+      "texto_en": "Datasheet reading, multimeter and oscilloscope; classical control loops (PID).",
+      "texto_pt": "Leitura de datasheets, multímetro e osciloscópio; malhas de controle clássicas (PID).",
+      "texto_fr": "Lecture de datasheets, multimètre et oscilloscope ; boucles de commande classiques (PID)."
     },
     {
       "id": "portugues",
