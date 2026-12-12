@@ -351,3 +351,6 @@ main { max-width: var(--w); margin: 0 auto; padding: 0 var(--pad); }
   .langs a { padding: 4px 6px; }
 }
 @media (max-width: 340px) { .brand span { display: none; } }
+
+/* Vídeos em loop ocupam o quadro inteiro, como as fotos */
+video.media { display: block; width: 100%; object-fit: cover; }

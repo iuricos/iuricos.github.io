@@ -305,7 +305,7 @@ export const projects: Project[] = [
     category: 'aereo',
     year: '2026',
     featured: true,
-    cover: { image: 'pouso-capa.jpg', alt: { pt: 'Drone da EDRA pousando sobre o alvo', en: 'EDRA drone landing on the target', fr: 'Drone de l’EDRA se posant sur la cible' } },
+    cover: { image: 'pouso-capa.jpg', alt: { pt: 'Drone da EDRA sobre a plataforma de pouso, na simulação do Gazebo', en: 'EDRA drone on the landing pad, in the Gazebo simulation', fr: 'Drone de l’EDRA sur la plateforme d’atterrissage, dans la simulation Gazebo' } },
     media: [
       { video: 'pouso-voo-real.mp4', alt: { pt: 'Voo real: busca, detecção e pouso', en: 'Real flight: search, detection and landing', fr: 'Vol réel : recherche, détection et atterrissage' } },
       { image: 'pouso-gazebo.jpg', alt: { pt: 'A mesma missão na simulação no Gazebo', en: 'The same mission in Gazebo simulation', fr: 'La même mission en simulation sur Gazebo' } },
@@ -320,7 +320,7 @@ export const projects: Project[] = [
     category: 'humanoides',
     year: '2026',
     featured: true,
-    cover: { image: 'unbeatables-capa.jpg', alt: { pt: 'Robôs humanoides da UnBeatables', en: 'UnBeatables humanoid robots', fr: 'Robots humanoïdes d’UnBeatables' } },
+    cover: { image: 'unbeatables-capa.jpg', alt: { pt: 'Humanoide K1 em frente ao gol, no campo de futebol simulado no MuJoCo', en: 'K1 humanoid in front of the goal, on the soccer field simulated in MuJoCo', fr: 'Humanoïde K1 devant le but, sur le terrain de football simulé dans MuJoCo' } },
     media: [
       { image: 'nao.jpg', alt: { pt: 'O humanoide NAO', en: 'The NAO humanoid', fr: 'L’humanoïde NAO' } },
       { image: 'k1-mujoco.jpg', alt: { pt: 'O K1 caminhando na simulação no MuJoCo', en: 'The K1 walking in MuJoCo simulation', fr: 'Le K1 marchant en simulation MuJoCo' } },
@@ -334,7 +334,7 @@ export const projects: Project[] = [
     category: 'pesquisa',
     year: '2026 – 2027',
     featured: true,
-    cover: { image: 'pibic-capa.jpg', alt: { pt: 'Missão de manipulação robótica avaliada por um VLM', en: 'Robotic manipulation mission evaluated by a VLM', fr: 'Mission de manipulation robotique évaluée par un VLM' } },
+    cover: { image: 'pibic-capa.jpg', alt: { pt: 'Gráfico da fronteira de Pareto: custo por vídeo versus falsos positivos corrigidos em cada cenário', en: 'Pareto frontier chart: cost per video versus false positives corrected in each scenario', fr: 'Graphique de la frontière de Pareto : coût par vidéo et faux positifs corrigés pour chaque scénario' } },
     stack: ['Python', 'Gemini Robotics-ER 2', 'VLMs', 'LLMs'],
   },
   {
@@ -344,7 +344,7 @@ export const projects: Project[] = [
     category: 'ia',
     year: '2025 – 2026',
     featured: true,
-    cover: { image: 'prisma-capa.jpg', alt: { pt: 'Fluxo dos agentes de IA no n8n', en: 'AI agent workflow in n8n', fr: 'Flux des agents d’IA dans n8n' } },
+    cover: { image: 'prisma-capa.png', alt: { pt: 'Logotipo da Yello com o slogan “Cada sonho merece um lugar no mundo.”', en: 'Yello logo with the slogan “Cada sonho merece um lugar no mundo.”', fr: 'Logo de Yello avec le slogan « Cada sonho merece um lugar no mundo. »' } },
     stack: ['n8n', 'RAG', 'MCP', 'Supabase', 'Docker', 'AWS', 'WhatsApp'],
   },
   {
@@ -353,33 +353,19 @@ export const projects: Project[] = [
     id: 'ocean_samsung',
     category: 'produto',
     year: '2026 – 2027',
-    cover: { image: 'ocean-capa.jpg', alt: { pt: 'Oficina de design thinking na residência OCEAN', en: 'Design thinking workshop at the OCEAN residency', fr: 'Atelier de design thinking à la résidence OCEAN' } },
+    cover: { image: 'ocean-capa.jpg', alt: { pt: 'Logotipos da Samsung e do Ocean', en: 'Samsung and Ocean logos', fr: 'Logos de Samsung et d’Ocean' } },
     stack: ['Design thinking', 'Ideação de produto', 'Prototipagem'],
-  },
-  {
-    slug: 'biodigestor',
-    name: { pt: 'Biodigestor automatizado', en: 'Automated biodigester', fr: 'Biodigesteur automatisé' },
-    id: 'ic_biogas',
-    category: 'pesquisa',
-    year: '2022 – 2023',
-    cover: { image: 'biodigestor-capa.jpg', alt: { pt: 'O biodigestor automatizado no Espaço Maker do CEMI Gama', en: 'The automated biodigester at the CEMI Gama Maker Space', fr: 'Le biodigesteur automatisé à l’Espace Maker du CEMI Gama' } },
-    stack: ['Arduino', 'C', 'Python', 'Sensores de pH e temperatura'],
   },
 ];
 
 // ---------------------------------------------------------------------
 // Galeria (filtrável por categoria). Acrescente quantas fotos/vídeos quiser.
 // ---------------------------------------------------------------------
+// Itens da trajetória cujo detalhe virou post no blog (id do banco → pasta do post).
+export const entryPosts: Record<string, string> = { ic_biogas: 'biodigestor' };
+
 export const gallery: (Media & { category: Category; tall?: boolean })[] = [
-  { category: 'aereo', video: 'pouso-voo-real.mp4', alt: { pt: 'Pouso de precisão em voo real', en: 'Precision landing in real flight', fr: 'Atterrissage de précision en vol réel' } },
-  { category: 'humanoides', image: 'nao.jpg', tall: true, alt: { pt: 'Humanoide NAO', en: 'NAO humanoid', fr: 'Humanoïde NAO' } },
-  { category: 'aereo', image: 'edra-drone.jpg', alt: { pt: 'Drone autônomo da EDRA', en: 'EDRA autonomous drone', fr: 'Drone autonome de l’EDRA' } },
-  { category: 'humanoides', image: 'k1-mujoco.jpg', alt: { pt: 'K1 no MuJoCo', en: 'K1 in MuJoCo', fr: 'K1 dans MuJoCo' } },
-  { category: 'fpv', image: 'fpv-drone.jpg', tall: true, alt: { pt: 'Meu drone FPV de 5 polegadas', en: 'My 5-inch FPV drone', fr: 'Mon drone FPV 5 pouces' } },
-  { category: 'fpv', youtube: '', alt: { pt: 'Voo FPV (vídeo no YouTube)', en: 'FPV flight (YouTube video)', fr: 'Vol FPV (vidéo YouTube)' } },
-  { category: 'aereo', image: 'cbr-2024.jpg', alt: { pt: 'Equipe EDRA na CBR 2024', en: 'EDRA team at CBR 2024', fr: 'Équipe EDRA à la CBR 2024' } },
-  { category: 'pesquisa', image: 'biodigestor-capa.jpg', alt: { pt: 'Biodigestor automatizado', en: 'Automated biodigester', fr: 'Biodigesteur automatisé' } },
-  { category: 'eventos', image: 'curicaca.jpg', alt: { pt: 'Apresentação no festival Curicaca', en: 'Presentation at the Curicaca festival', fr: 'Présentation au festival Curicaca' } },
+  { category: 'aereo', image: 'edra-voo-campo.jpg', tall: true, alt: { pt: 'De costas, com a camisa da EDRA, acompanho um drone da equipe pousado no gramado', en: 'From behind, wearing the EDRA shirt, I watch one of the team’s drones on the lawn', fr: 'De dos, avec le maillot de l’EDRA, je surveille un drone de l’équipe posé sur la pelouse' } },
 ];
 
 // ---------------------------------------------------------------------
@@ -395,7 +381,7 @@ export const hobbies: { title: T; text: T; meta: T; media: Media; bancoId?: stri
       fr: 'Je pilote et construis mes propres drones, de la soudure au réglage dans Betaflight. Voler en immersion m’a donné une intuition de la dynamique de vol, et ce loisir est devenu un travail de prises de vue aériennes.',
     },
     meta: { pt: 'Desde 2023 · drone de 5" · Betaflight', en: 'Since 2023 · 5" drone · Betaflight', fr: 'Depuis 2023 · drone 5" · Betaflight' },
-    media: { image: 'fpv-drone.jpg', alt: { pt: 'Drone FPV montado por mim', en: 'FPV drone I built', fr: 'Drone FPV que j’ai construit' } },
+    media: { video: 'fpv-montagem.mp4', alt: { pt: 'Timelapse da montagem de um drone FPV na bancada', en: 'Timelapse of building an FPV drone at the workbench', fr: 'Timelapse du montage d’un drone FPV sur l’établi' } },
   },
   {
     bancoId: 'escoteiros_tesoureiro',
@@ -406,7 +392,7 @@ export const hobbies: { title: T; text: T; meta: T; media: Media; bancoId?: stri
       fr: 'Chez les Scouts du Brésil, j’ai été trésorier de l’équipe régionale du District fédéral, gérant la trésorerie et participant à l’organisation des activités de la branche Route.',
     },
     meta: { pt: 'Escoteiros do Brasil · Ramo Pioneiro', en: 'Scouts of Brazil · Rover Scouts', fr: 'Scouts du Brésil · branche Route' },
-    media: { image: 'escoteiros.jpg', alt: { pt: 'Atividade escoteira', en: 'Scouting activity', fr: 'Activité scoute' } },
+    media: { image: 'escoteiros.jpg', alt: { pt: 'Iuri, de lenço escoteiro, apontando para o planejamento de atividades no quadro branco', en: 'Iuri, wearing a scout scarf, pointing at the activity plan on the whiteboard', fr: 'Iuri, avec un foulard scout, montrant le planning des activités au tableau blanc' } },
   },
 ];
 

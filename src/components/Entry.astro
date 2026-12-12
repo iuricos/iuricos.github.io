@@ -4,7 +4,7 @@ import { Image } from 'astro:assets';
 import type { ImageMetadata } from 'astro';
 import { campo, rich, type Item } from '../lib/banco';
 import { href, type Lang } from '../lib/i18n';
-import { projects } from '../data/site';
+import { projects, entryPosts } from '../data/site';
 interface Props { item: Item; lang: Lang }
 const { item: it, lang } = Astro.props;
 
@@ -18,6 +18,8 @@ const SIGLAS: Record<string, string> = {
 };
 const sigla = SIGLAS[it.id] ?? it.id.slice(0, 3).toUpperCase();
 const proj = projects.find((p) => p.id === it.id);
+const post = entryPosts[it.id];
+const link = proj ? href(lang, `projects/${proj.slug}`) : post ? href(lang, `blog/${post}`) : undefined;
 const titulo = campo(it, 'titulo', lang);
 const local = campo(it, 'local', lang);
 const datas = campo(it, 'datas', lang);
@@ -26,7 +28,7 @@ const texto = campo(it, 'curto', lang) || campo(it, 'texto', lang);
 <article class="entry reveal">
   <div class="badge">{logo ? <Image src={logo} alt="" width={52} height={52} style="border-radius:6px;object-fit:contain" /> : sigla}</div>
   <div>
-    <h3>{proj ? <a href={href(lang, `projects/${proj.slug}`)}>{titulo}</a> : titulo}</h3>
+    <h3>{link ? <a href={link}>{titulo}</a> : titulo}</h3>
     <p class="org">{local && <>{local} · </>}<span class="when">{datas}</span></p>
     {texto && <p class="desc" set:html={rich(texto)} />}
   </div>
