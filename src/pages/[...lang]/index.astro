@@ -36,7 +36,7 @@ const num = () => ++n;
       <h1>Iuri <em>Cavalcante</em></h1>
       <p class="lead">{tr(ui.lede, lang)}</p>
       <div class="actions">
-        {temCv && <a class="btn" href={asset(cv)}>{tr(ui.cv, lang)} <small>PDF</small></a>}
+        {temCv && <a class="btn" href={asset(cv)} download>{tr(ui.cv, lang)} <small>PDF</small></a>}
         <a href={`mailto:${config.email}`}>E-mail</a>
         <a href={config.linkedin} rel="me">LinkedIn</a>
         <a href={config.lattes} rel="me">Lattes</a>
@@ -156,7 +156,7 @@ const num = () => ++n;
       <a href={config.linkedin} rel="me">LinkedIn</a>
       <a href={config.lattes} rel="me">Lattes</a>
       {config.github && <a href={config.github} rel="me">GitHub</a>}
-      {temCv && <a href={asset(cv)}>{tr(ui.cv, lang)} (PDF)</a>}
+      {temCv && <a href={asset(cv)} download>{tr(ui.cv, lang)} (PDF)</a>}
     </div>
   </Section>
 </Layout>
