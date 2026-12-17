@@ -232,22 +232,22 @@
         "controle",
         "eletronica"
       ],
-      "datas": "2023 – 2024, 2026",
+      "datas": "2024, 2026",
       "titulo_en": "Aerial Robotics Team (EDRA), UnB",
       "titulo_pt": "Equipe de Robótica Aérea (EDRA), UnB",
-      "texto_en": "Electronics division (2023–2024): maintenance and repair of the team's drones, including soldering and electronic assembly. Control division (2026): developing control loops and algorithms for autonomous drone missions with ROS 2 and PX4. Competed in the Brazilian Robotics Competition (CBR) 2024.",
-      "texto_pt": "Área de eletrônica (2023–2024): manutenção e reparo dos drones da equipe, incluindo soldagem e montagem eletrônica. Área de controle (2026): desenvolvimento de malhas de controle e algoritmos para missões autônomas de drones com ROS 2 e PX4. Participação na Competição Brasileira de Robótica (CBR) 2024.",
-      "curto_en": "Electronics (2023–2024: drone maintenance, soldering) and control (2026: autonomous mission algorithms with ROS 2, PX4). CBR 2024.",
-      "curto_pt": "Eletrônica (2023–2024: manutenção de drones, soldagem) e controle (2026: algoritmos de missões autônomas com ROS 2, PX4). CBR 2024.",
+      "texto_en": "Electronics division (2024): maintenance and repair of the team's drones, including soldering and electronic assembly. Control division (2026): developing control loops and algorithms for autonomous drone missions with ROS 2 and PX4. Competed in the Brazilian Robotics Competition (CBR) 2024.",
+      "texto_pt": "Área de eletrônica (2024): manutenção e reparo dos drones da equipe, incluindo soldagem e montagem eletrônica. Área de controle (2026): desenvolvimento de malhas de controle e algoritmos para missões autônomas de drones com ROS 2 e PX4. Participação na Competição Brasileira de Robótica (CBR) 2024.",
+      "curto_en": "Electronics (2024: drone maintenance, soldering) and control (2026: autonomous mission algorithms with ROS 2, PX4). CBR 2024.",
+      "curto_pt": "Eletrônica (2024: manutenção de drones, soldagem) e controle (2026: algoritmos de missões autônomas com ROS 2, PX4). CBR 2024.",
       "titulo_fr": "Équipe de robotique aérienne (EDRA), UnB",
-      "texto_fr": "Pôle électronique (2023–2024) : maintenance et réparation des drones de l'équipe, y compris soudure et assemblage électronique. Pôle contrôle (2026) : développement de boucles de commande et d'algorithmes pour des missions autonomes de drones avec ROS 2 et PX4. Participation à la Compétition brésilienne de robotique (CBR) 2024.",
-      "curto_fr": "Électronique (2023–2024 : maintenance de drones, soudure) et contrôle (2026 : algorithmes de missions autonomes avec ROS 2, PX4). CBR 2024.",
+      "texto_fr": "Pôle électronique (2024) : maintenance et réparation des drones de l'équipe, y compris soudure et assemblage électronique. Pôle contrôle (2026) : développement de boucles de commande et d'algorithmes pour des missions autonomes de drones avec ROS 2 et PX4. Participation à la Compétition brésilienne de robotique (CBR) 2024.",
+      "curto_fr": "Électronique (2024 : maintenance de drones, soudure) et contrôle (2026 : algorithmes de missions autonomes avec ROS 2, PX4). CBR 2024.",
       "simples_en": "A university team that builds drones capable of flying missions without a pilot.",
       "simples_pt": "Uma equipe da universidade que constrói drones capazes de cumprir missões sem piloto.",
       "simples_fr": "Une équipe universitaire qui construit des drones capables d'accomplir des missions sans pilote.",
-      "detalhes_pt": "Drones sempre foram uma paixão, e a EDRA é onde mais aprendo sobre eles na prática.\n\nEntrei na equipe em 2023 na área de eletrônica. Até 2024 fui responsável por manter os drones da equipe voando: diagnosticar falhas, consertar, soldar e refazer a montagem eletrônica. Em 2024 participei da Competição Brasileira de Robótica (CBR) com a equipe.\n\nEm 2025 pausei minha participação e voltei em 2026, agora na área de controle, onde desenvolvo malhas de controle e algoritmos para missões autônomas usando ROS 2 e PX4, com testes em simulação (Gazebo) e em voo real.",
-      "detalhes_en": "Drones have always been a passion of mine, and EDRA is where I learn the most about them in practice.\n\nI joined the team in 2023 in the electronics division. Through 2024 I was responsible for keeping the team's drones flying: diagnosing failures, repairing them, soldering, and redoing electronic assemblies. In 2024 I competed with the team at the Brazilian Robotics Competition (CBR).\n\nI paused my participation in 2025 and came back in 2026 to the control division, where I develop control loops and algorithms for autonomous missions using ROS 2 and PX4, tested both in simulation (Gazebo) and in real flight.",
-      "detalhes_fr": "Les drones ont toujours été une passion, et l'EDRA est l'endroit où j'en apprends le plus sur eux en pratique.\n\nJ'ai rejoint l'équipe en 2023 au pôle électronique. Jusqu'en 2024, j'étais chargé de maintenir les drones de l'équipe en état de vol : diagnostiquer les pannes, les réparer, souder et refaire les assemblages électroniques. En 2024, j'ai participé avec l'équipe à la Compétition brésilienne de robotique (CBR).\n\nJ'ai mis ma participation en pause en 2025 et je suis revenu en 2026 au pôle contrôle, où je développe des boucles de commande et des algorithmes pour des missions autonomes avec ROS 2 et PX4, testés en simulation (Gazebo) et en vol réel."
+      "detalhes_pt": "Drones sempre foram uma paixão, e a EDRA é onde mais aprendo sobre eles na prática.\n\nEntrei na equipe em 2024 na área de eletrônica. Naquele ano fui responsável por manter os drones da equipe voando: diagnosticar falhas, consertar, soldar e refazer a montagem eletrônica. Também em 2024 participei da Competição Brasileira de Robótica (CBR) com a equipe.\n\nEm 2025 pausei minha participação e voltei em 2026, agora na área de controle, onde desenvolvo malhas de controle e algoritmos para missões autônomas usando ROS 2 e PX4, com testes em simulação (Gazebo) e em voo real.",
+      "detalhes_en": "Drones have always been a passion of mine, and EDRA is where I learn the most about them in practice.\n\nI joined the team in 2024 in the electronics division. That year I was responsible for keeping the team's drones flying: diagnosing failures, repairing them, soldering, and redoing electronic assemblies. Also in 2024, I competed with the team at the Brazilian Robotics Competition (CBR).\n\nI paused my participation in 2025 and came back in 2026 to the control division, where I develop control loops and algorithms for autonomous missions using ROS 2 and PX4, tested both in simulation (Gazebo) and in real flight.",
+      "detalhes_fr": "Les drones ont toujours été une passion, et l'EDRA est l'endroit où j'en apprends le plus sur eux en pratique.\n\nJ'ai rejoint l'équipe en 2024 au pôle électronique. Cette année-là, j'étais chargé de maintenir les drones de l'équipe en état de vol : diagnostiquer les pannes, les réparer, souder et refaire les assemblages électroniques. Toujours en 2024, j'ai participé avec l'équipe à la Compétition brésilienne de robotique (CBR).\n\nJ'ai mis ma participation en pause en 2025 et je suis revenu en 2026 au pôle contrôle, où je développe des boucles de commande et des algorithmes pour des missions autonomes avec ROS 2 et PX4, testés en simulation (Gazebo) et en vol réel."
     },
     {
       "id": "edra_busca_pouso",
@@ -484,10 +484,10 @@
       ],
       "titulo_en": "French",
       "titulo_pt": "Francês",
-      "texto_en": "B2 (DELF B2 taken, result pending)",
-      "texto_pt": "B2 (DELF B2 realizado, aguardando resultado)",
+      "texto_en": "B2 (DELF B2)",
+      "texto_pt": "B2 (DELF B2)",
       "titulo_fr": "Français",
-      "texto_fr": "B2 (DELF B2 passé, résultat en attente)"
+      "texto_fr": "B2 (DELF B2)"
     },
     {
       "id": "fapdf_destaque",
